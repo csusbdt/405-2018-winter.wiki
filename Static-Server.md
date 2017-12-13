@@ -31,7 +31,8 @@ const st = require('st');
 const port = 8000;
 
 var mount = st({
-        path: 'public/'
+        path: 'public/',
+        index: 'index.html'
 });
 
 const server = http.createServer((req, res) => {
