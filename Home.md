@@ -10,7 +10,7 @@
 
 |     __id__    |  __Notes__                                                |
 |---------------|-----------------------------------------------------------|
-| git           |                                                           |
+| git           | [[Git]]                                                   |
 | html          |                                                           |
 | css           |                                                           |
 | dom           | [DOM Tutorial](https://dom-tutorials.appspot.com/)        |
