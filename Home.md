@@ -21,7 +21,7 @@
 | pg            | [Pg](Pg)                                                  |
 | forms         | [Forms](Forms)                                            |
 | sessions      | [Sessions](Sessions)                                      |
-| login         | [Login](Login)  __DO__                                    |
+| login         | [Login](Login)                                            |
 | app           | expand login to use database                              |
 | ajax          | convert app to single-page, JSON                          |
 | express       | rewrite app to use express framework                      |
