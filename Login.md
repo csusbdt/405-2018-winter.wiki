@@ -1,7 +1,3 @@
-## NOTE
-
-This assignment is not yet done.
-
 ## Overview
 
 The purpose of this assignment is to learn how to implement user login.
