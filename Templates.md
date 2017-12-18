@@ -7,10 +7,11 @@ with the use of HTML templates.
 
 ## Instructions
 
-Extend the login app so that the logged in user sees the number of times he or she pressed a button.
+Extend the login app so that the logged in user sees the number of times he successfully logged in
+and unsuccessfully attempted to log in.
 
-Construct an HTML template that includes placeholder information to insert the number of times
-the button was pressed.
+Construct an HTML template that includes placeholder information to insert the number of 
+successful and unsuccessful login attempts.
 
 __problem 1__
 
