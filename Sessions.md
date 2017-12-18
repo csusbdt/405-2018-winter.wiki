@@ -18,9 +18,11 @@ that enable the user to select between 2 colors that are somehow used in
 the Web pages in your app (such as being the color of text on the page).
 
 The user's color choice should be maintained by the server so that
-When the user reloads the page, the selected color is used.
+when the user reloads the page, the selected color is used.
 
-Solve this problem using HTTP cookies and the Node.js API; do not use a third party module to set and get session cookies.  (Note: anything you get using _npm_ is a third party module.)
+Solve this problem using HTTP cookies and the Node.js API; 
+do not use a third party module to set and get session cookies.
+(Note: anything you get using _npm_ is a third party module.)
 
 ## Hint
 
