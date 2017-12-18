@@ -20,10 +20,10 @@
 | static        | [[Static Server]]                                         |
 | sql           | [[SQL]]                                                   |
 | pg            | [Pg](Pg)                                                  |
-| forms         | [Forms](Forms)                                            |
-| sessions      | [Sessions](Sessions)                                      |
+| forms         | [[Forms]]                                                 |
+| sessions      | [[Sessions]]                                              |
 | login         | [Login](Login)                                            |
-| app           | expand login to use database                              |
+| app           | [[Database]] expand login to use database                 |
 | ajax          | convert app to single-page, JSON                          |
 | express       | rewrite app to use express framework                      |
 | https         | https module                                              |
