@@ -152,11 +152,11 @@ Your application should allow users to log in and log out any number of times wi
 
 __problem 2__
 
-Add a last-accessed timestamp to session objects and use this to expire sessions.
+Add a property named `lastAccess` to session objects that records the last time the session object was accessed.
+Use [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) to obtain the current moment in milliseconds.
+
+Use the lastAccess property to expire sessions that have not been accessed with 5000 milliseconds (5 seconds).
 Check for expired sessions each time you create a new session.
+Use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions from the `sessions` map.
 
-[Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) returns the time of the current moment in milliseconds.
-
-Use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions.
-
-To facilitate testing, expire sessions if unaccessed within 5000 milliseconds (5 seconds).
+Fully test your implementation to verify correctness.
