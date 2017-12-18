@@ -50,6 +50,10 @@ server.listen(port, () => {
 });
 ~~~
 
+__problem__
+
 Add content to the public folder and got to http://localhost:8000/ to test that the server is working correctly.
 
 Include an `img` element in one of your pages that refers to an image file in the public folder.  Test that browsers load and render the Web page as expected.
+
+Use an external style sheet to style the web pages.
