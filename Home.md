@@ -2,6 +2,7 @@
 
 ## Announcements
 
+* [http://localhost:8000/](http://localhost:8000/){:target="_blank"}
 * <a href="http://localhost:8000/" target="_blank">http://localhost:8000/</a>
 * I will be developing this class over Winter break.
   Contact me if you want to get an early start on assignments.
