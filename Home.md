@@ -23,7 +23,8 @@
 | forms         | [[Forms]]                                                 |
 | sessions      | [[Sessions]]                                              |
 | login         | [[Login]]                                                 |
-| app           | [[App]] expand login to use database, dev into app        |
+| templates     | [[Templates]]                                             |
+| app           | [[App]] expand login to use database, make into app that does something |
 | ajax          | [[Ajax]] convert app to single-page, JSON                 |
-| express       | rewrite app to use express framework                      |
-| https         | https module                                              |
+| express       | [[Express]] rewrite the app to use the express framework  |
+| https         | [[HTTPS]] convert and configure app to run over https     |
