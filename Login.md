@@ -143,7 +143,7 @@ node main
 Test that the app works as expected.
 
 The above code logs out users by setting the _loggedIn_ attribute of session objects to false.
-Your last job in this assignment is to modify the code so that logging out is accomplished by destroying the current session
-and letting a new session id to get generated.
+Your last job in this assignment is to modify the code so that logging out is accomplished by destroying the current session.
 The process is more secure because it stops private data from leaking out of session objects 
 to unauthenticated requests.
+Your application should allow users to log in and log out any number of times without restarting the server.
