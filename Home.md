@@ -19,11 +19,11 @@
 | tcp-server    | [[TCP Server]]                                            |
 | static        | [[Static Server]]                                         |
 | sql           | [[SQL]]                                                   |
-| pg            | [Pg](Pg)                                                  |
+| pg            | [[Pg]]                                                    |
 | forms         | [[Forms]]                                                 |
 | sessions      | [[Sessions]]                                              |
-| login         | [Login](Login)                                            |
-| app           | [[Database]] expand login to use database                 |
-| ajax          | convert app to single-page, JSON                          |
+| login         | [[Login]]                                                 |
+| app           | [[App]] expand login to use database, dev into app        |
+| ajax          | [[Ajax]] convert app to single-page, JSON                 |
 | express       | rewrite app to use express framework                      |
 | https         | https module                                              |
