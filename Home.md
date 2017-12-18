@@ -2,6 +2,7 @@
 
 ## Announcements
 
+* <a href="http://localhost:8000/" target="_blank">http://localhost:8000/</a>
 * I will be developing this class over Winter break.
   Contact me if you want to get an early start on assignments.
   The course will be a variation on [CSE 405 from 2015](https://github.com/csusbdt/405-2015/wiki).
