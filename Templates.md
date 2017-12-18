@@ -9,8 +9,18 @@ with the use of an HTML templates.
 
 Extend the login app so that the logged in user sees the number of times he or she pressed a button.
 
-Construct an HTML template that includes placeholder information to insert 
-Read HTML templates from the file system and use for the pages of the web application.
+Construct an HTML template that includes placeholder information to insert the number of times
+the button was pressed.
 
-__problem__
+__problem 1__
 
+Instead of including the HTML templates directly in the source code, 
+read them from the file system when the server starts up.
+
+__problem 2__
+
+Convert the login form to a template.
+Include a placeholder in the login form template to include
+a messages to the user.
+When the user supplies an incorrect username and password pair,
+include the message _Bad username or password_ with the login form.
