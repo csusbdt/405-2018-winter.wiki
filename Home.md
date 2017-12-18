@@ -12,8 +12,8 @@
 |     __id__    |  __Notes__                                                |
 |---------------|-----------------------------------------------------------|
 | git           | [[Git]]                                                   |
-| html          |                                                           |
-| css           |                                                           |
+| html          | Review as needed.                                         |
+| css           | Review as needed.                                         |
 | dom           | [DOM Tutorial](https://dom-tutorials.appspot.com/)        |
 | javascript    | [Modern Javascript Tutorial](https://javascript.info/)    |
 | tcp-server    | [[TCP Server]]                                            |
