@@ -142,8 +142,21 @@ node main
 
 Test that the app works as expected.
 
+__problem 1__
+
 The above code logs out users by setting the _loggedIn_ attribute of session objects to false.
 Your last job in this assignment is to modify the code so that logging out is accomplished by destroying the current session.
 The process is more secure because it stops private data from leaking out of session objects 
 to unauthenticated requests.
 Your application should allow users to log in and log out any number of times without restarting the server.
+
+__problem 2__
+
+Add a last-accessed timestamp to session objects and use this to expire sessions.
+Check for expired sessions each time you create a new session.
+
+[Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) returns the time of the current moment in milliseconds.
+
+Use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions.
+
+To facilitate testing, expire sessions if unaccessed within 5000 milliseconds (5 seconds).
