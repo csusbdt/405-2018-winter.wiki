@@ -146,3 +146,10 @@ node main
 
 Test that the app works as expected.
 
+## Problem: Destroy session objects for log out
+
+The above code logs out users by setting the _loggedIn_ attribute of session objects to false.
+Modify the code so that logging out is accomplished by destroying the current session
+and letting a new session id to get generated.
+The process is more secure because it stops private data from leaking out of session objects 
+to unauthenticated requests.
