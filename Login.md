@@ -144,7 +144,7 @@ Test that the app works as expected.
 
 __problem 1__
 
-The above code logs out users by setting the _loggedIn_ attribute of session objects to false.
+The above code logs out users by setting the _loggedIn_ property of session objects to false.
 Your last job in this assignment is to modify the code so that logging out is accomplished by destroying the current session.
 The process is more secure because it stops private data from leaking out of session objects 
 to unauthenticated requests.
