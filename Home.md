@@ -24,7 +24,7 @@
 | sessions      | [[Sessions]]                                              |
 | login         | [[Login]]                                                 |
 | templates     | [[Templates]]                                             |
-| app           | [[App]] expand login to use database, make into app that does something |
-| ajax          | [[Ajax]] convert app to single-page, JSON                 |
+| database      | [[Database]]                                              |
 | express       | [[Express]] rewrite the app to use the express framework  |
+| ajax          | [[Ajax]] convert app to single-page, JSON                 |
 | https         | [[HTTPS]] convert and configure app to run over https     |
