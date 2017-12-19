@@ -1,4 +1,4 @@
-Expand the login app to use database for user credentials and sessions.
+Expand the template app to use a database for user credentials and sessions.
 
 
 
