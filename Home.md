@@ -14,8 +14,8 @@
 | git           | [[Git]]                                                   |
 | html          | Review as needed.                                         |
 | css           | Review as needed.                                         |
-| dom           | [DOM Tutorial](https://dom-tutorials.appspot.com/)        |
-| javascript    | [Modern Javascript Tutorial](https://javascript.info/)    |
+| dom           | Review as needed. [DOM Tutorial](https://dom-tutorials.appspot.com/)        |
+| javascript    | Review as needed. [Modern Javascript Tutorial](https://javascript.info/)    |
 | tcp-server    | [[TCP Server]]                                            |
 | static        | [[Static Server]]                                         |
 | sql           | [[SQL]]                                                   |
