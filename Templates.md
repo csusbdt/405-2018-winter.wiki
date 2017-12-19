@@ -13,6 +13,102 @@ and unsuccessfully attempted to log in.
 Construct an HTML template that includes placeholder information to insert the number of 
 successful and unsuccessful login attempts.
 
+Here is the main.js file for my solution.
+
+~~~
+const http        = require('http');
+const st          = require('st');
+const querystring = require('querystring');
+const sessions    = require('./sessions.js');
+
+const port = 8000;
+
+var mount = st({
+	path: 'public/'
+});
+
+const server = http.createServer((req, res) => { 
+  let session = sessions.getSession(req, res);
+  if (req.url === '/logout') {
+    session.loggedIn = false;
+    sendLoginForm(res);
+  } else if (req.url === '/login') {
+    handleLogin(req, res, session);
+  } else if (!session.loggedIn) {
+    sendLoginForm(res);
+  } else if (req.url === '/buttonclick') {
+    handleButtonClick(res, session);
+  } else if (req.url === '/') {
+    sendHomePage(res, session);
+  } else {
+    mount(req, res);
+  }
+});
+
+server.listen(port, () => {
+  console.log(`Server running at http://localhost:${port}/`);
+});
+
+function sendLoginForm(res) {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/html');
+  res.end(
+    '<form action="./login" method="post">'                           +
+    '  username: '                                                    +
+    '  <input type="text" name="username" size="32" value="fred" />'  +
+    '  <br> '                                                         +
+    '  password: '                                                    +
+    '  <input type="text" name="password" size="32" value="1234" />'  +
+    '  <br> '                                                         +
+    '  <input type="submit" value="Login" />'                         +
+    '</form>'
+  );
+}
+
+function handleLogin(req, res, session) {
+  let body = '';
+  req.on('data', (chunk) => {
+    body += chunk;
+  });
+  req.on('end', () => {
+    let form = querystring.parse(body);
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/plain');
+    if (form.username === 'fred' && form.password === '1234') {
+      session.loggedIn = true;
+      res.statusCode = 301;
+      res.setHeader('Location', '/');
+      res.end();
+    } else {
+      session.loggedIn = false;
+      res.end();
+    }
+  });
+}
+
+function sendHomePage(res, session) {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/html');
+  res.end(
+    '<link rel="stylesheet" href="styles.css">'           +
+    '<p>Button clicks: ' + session.buttonClicks + '</p>'  +
+    '<form action="./buttonclick" method="post">'         +
+    '  <input type="submit" value="Click me" />'          +
+    '</form>'                                             +
+    '<form action="./logout" method="post">'              +
+    '  <input type="submit" value="Logout" />'            +
+    '</form>'
+  );
+}
+
+function handleButtonClick(res, session) {
+  ++session.buttonClicks;
+  res.statusCode = 301;
+  res.setHeader('Location', '/');
+  res.end();
+}
+~~~
+
 __problem 1__
 
 Instead of including the HTML templates directly in the source code, 
@@ -22,6 +118,6 @@ __problem 2__
 
 Convert the login form to a template.
 Include a placeholder in the login form template to include
-a messages to the user.
+messages to the user.
 When the user supplies an incorrect username and password pair,
 include the message _Bad username or password_ with the login form.
