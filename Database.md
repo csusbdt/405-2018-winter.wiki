@@ -11,6 +11,17 @@ session ids will be lost.
 
 Refer to the [[Pg]] assignment to connect to a PostgreSQL database.
 
+Do not put database access code directly in main.js.
+Instead, create a Node.js module file named _db.js_ and export the functions you need.
+The db module is similar to the sessions module
+so use the sessions module as an example.
+Here are the functions I recommend that you export from the db module.
+
+~~~
+getUser(username, cb)
+setUser(username, cb)
+~~~
+
 __problem__
 
 Provide a means for the user to store a paragraph of information in the database,
