@@ -64,14 +64,14 @@ make install
 # Create the server's data folder.
 ~/postgres/bin/initdb -D ~/postgres/data/
 
-# Create the gift database.
-~/postgres/bin/createdb gift
+# Create the sql database (for the _sql_ assignment).
+~/postgres/bin/createdb sql
 
 # Start the postgres server.
 ~/postgres/bin/postgres -D ~/postgres/data/
 
 # Run the command line client .
-~/postgres/bin/psql -h localhost -d gift
+~/postgres/bin/psql -h localhost -d sql
 
 # Shutdown the postres server.
 ~/postgres/bin/pg_ctl  -D ~/postgres/data/ stop 
