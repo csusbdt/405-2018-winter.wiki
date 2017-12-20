@@ -4,7 +4,7 @@ The purpose of this assignment is to learn about relational databases and how to
 
 ## Assignment Folder
 
-Create a folder named _sql_ for this assignment.
+Create a folder named _psql_ for this assignment.
 When you have completed this assignment, you should have a single file in this folder
 named _examples.sql_.
 
@@ -95,6 +95,13 @@ Make sure that you cover these operations in your research.
 * delete a row from a table using a primary key
 
 Learn how to perform the above operations from within the psql command line client.
+You may also find the following psql commands useful; these are not standard SQL but psql-specific.
+
+~~~
+\h [SQL command]  -- get help on a specific SQL command
+\dt               -- list tables
+\q                -- quit
+~~~
 
 To practice these operations, you need a database to work on.  The following shows how to create a database called _sam_ from the operating system command line.
 
