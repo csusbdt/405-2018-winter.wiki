@@ -50,7 +50,7 @@ The other time you interact with the database is when the user clicks the button
 In this case, increment the buttonClicks field in the database with the following SQL.
 
 ~~~
-
+"update users set buttonClicks = buttonClicks + 1 where username = $1::text"
 ~~~
 
 You also need to update the buttonClicks property of the session object.
@@ -61,6 +61,13 @@ update the buttonClicks in the session with the value returned by the db.saveBut
 db.saveButtonClick(username, (buttonClicks) => {
     session.buttonClicks = buttonClicks;
 });
+~~~
+
+In addition to the update command above, you'll also need to 
+run a select command to get the current number of button clicks.
+
+~~~
+"select buttonClicks from users where username = $1::text"
 ~~~
 
 __problem__
