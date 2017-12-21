@@ -22,6 +22,47 @@ getUser(username, cb)
 setUser(username, cb)
 ~~~
 
+I also recommend that you keep track of button clicks in the session object.
+This will serve as a cache for the actual number of button clicks stored in the database.
+As a result, there are two times that you access the database for button clicks:
+when processing login form submission and when processing a button click event.
+
+When you receive a login form submission, you should get a user object from the db module
+for the submitted username and password.  This is done by calling `db.getUser(username, password, cb)`,
+where username and password are the username and password strings submitted by the user and `cb`
+is a callback function that db.getUser calls to pass a `user` object to the calling code.
+The function db.getUser passes null to the callback if the username/password pair is not valid,
+either because the username is not known or the password does not match the password in the database.
+Here is how this would look:
+
+~~~
+db.getUser(username, password, (user) => {
+  if (user === null) {
+    // Return login page with a message saying 'bad username or password'.
+  } else {
+    session.username     = user.username;
+    session.buttonClicks = user.buttonClicks;
+  }
+});
+~~~
+
+The other time you interact with the database is when the user clicks the button.
+In this case, increment the buttonClicks field in the database with the following SQL.
+
+~~~
+
+~~~
+
+You also need to update the buttonClicks property of the session object.
+To allow for the user to click the button from multiple browser tabs or multiple devices,
+update the buttonClicks in the session with the value returned by the db.saveButtonClick.
+
+~~~
+db.saveButtonClick(username, (buttonClicks) => {
+    session.buttonClicks = buttonClicks;
+});
+~~~
+
 __problem__
 
 Provide a means for the user to store a paragraph of information in the database,
