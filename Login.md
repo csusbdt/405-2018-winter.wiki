@@ -156,7 +156,7 @@ whether they are logged in or not.  To detect whether a user is logged,
 simply check that the session object has the username property set.
 
 ~~~
-if (session.username) {
+if (session.hasOwnProperty('username')) {
   // User is logged in.
 } else {
   // User is not logged in.
