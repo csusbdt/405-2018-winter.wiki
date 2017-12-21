@@ -18,7 +18,7 @@
 | javascript    | Review as needed. [Modern Javascript Tutorial](https://javascript.info/)    |
 | tcp-server    | [[TCP Server]]                                            |
 | static        | [[Static Server]]                                         |
-| sql           | [[SQL]]                                                   |
+| psql          | [[Psql]]                                                   |
 | pg            | [[Pg]]                                                    |
 | forms         | [[Forms]]                                                 |
 | sessions      | [[Sessions]]                                              |
