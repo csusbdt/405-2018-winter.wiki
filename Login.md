@@ -145,10 +145,23 @@ Test that the app works as expected.
 __problem 1__
 
 The above code logs out users by setting the _loggedIn_ property of session objects to false.
-Your last job in this assignment is to modify the code so that logging out is accomplished by destroying the current session.
+Your last job in this assignment is to modify the code so that logging out 
+is accomplished by destroying the current session.
 The process is more secure because it stops private data from leaking out of session objects 
 to unauthenticated requests.
 Your application should allow users to log in and log out any number of times without restarting the server.
+
+Keep in mind that session objects should get created for all users,
+whether they are logged in or not.  To detect whether a user is logged,
+simply check that the session object has the username property set.
+
+~~~
+if (session.username) {
+  // User is logged in.
+} else {
+  // User is not logged in.
+}
+~~~
 
 __problem 2__
 
