@@ -18,8 +18,8 @@ so use the sessions module as an example.
 Here are the functions I recommend that you export from the db module.
 
 ~~~
-getUser(username, cb)
-setUser(username, cb)
+getUser(username, password, cb)
+saveButtonClick(username, cb)
 ~~~
 
 I also recommend that you keep track of button clicks in the session object.
