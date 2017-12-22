@@ -32,7 +32,7 @@ for the submitted username and password.  This is done by calling `db.getUser(us
 where username and password are the username and password strings submitted by the user and `cb`
 is a callback function that db.getUser calls to pass a `user` object to the calling code.
 The function db.getUser passes null to the callback if the username/password pair is not valid,
-either because the username is not known or the password does not match the password in the database.
+either because the username is not known or because the password does not match the password in the database.
 Here is how this would look:
 
 ~~~
