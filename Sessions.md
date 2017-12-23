@@ -27,7 +27,7 @@ do not use a third party module to set and get session cookies.
 ## Hint
 
 This problem can take a while to solve.  To save you time, you can optionally use
-the following code I wrote to extract a session id.
+the following code to extract a session id.
 
 ~~~
 // Returns session id from the incoming HTTP message headers.
@@ -40,5 +40,14 @@ function extractSessionId(req) {
   let j = c.indexOf(';');
   if (j == -1) return c;
   return '' + c.substr(0, i);
+}
+~~~
+
+You can also use the following code to set session cookies.
+
+~~~
+function setSessionCookie(res, sessionId) {
+  let cookie = 'sessionId=' + sessionId;
+  res.setHeader('Set-Cookie', [cookie]);
 }
 ~~~
