@@ -76,3 +76,11 @@ function ajax(url, reqObj, handler) {
   req.send(JSON.stringify(reqObj));
 }
 ~~~
+
+Copy the express assignment code to the ajax folder and
+reorganize the application so that it relies on a single HTML file named _index.html_.
+Retrieve all user-specific data into index.html by using the `ajax` function defined in ajax.js.
+All user-specific data such as username, password, and button click events should be
+sent from the client to the server using the ajax function.
+
+
