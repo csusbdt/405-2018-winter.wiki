@@ -11,39 +11,67 @@ Study and experiment with the following code.
 ~~~
 // ajax.js
 //
-// The following ajax function assumes that all data sent and received is in
-// the form of a json encoded object sent using an http POST message.
+// The following ajax function assumes that all data sent 
+// and received is in the form of a json encoded object 
+// sent using an http POST message.  If all ajax interactions
+// in the app can abide by these restrictions, then this code 
+// can be used on the client side for all Ajax interactions.
+//
+// params:
+//    url     - serverside endpoint to submit request.
+//    reqObj  - clientside data in the form of a single object
+//              to be delivered to the server; can be null.
+//    handler - callback function that takes a single object
+//              received from the server.
 
 function ajax(url, reqObj, handler) {
-    var req = new XMLHttpRequest();
-    if (!req) {
-        alert('Browser not supported.');
-        return;
+  var req = new XMLHttpRequest();
+  if (!req) {
+    // Opera Mini does not support XMLHttpRequest, which
+    // is 2.8% of global requests according to caniuse.com.
+    alert('Browser not supported.'); 
+    return;
+  }
+
+  // Define and set the XMLHttpRequest ready state handler function.
+  req.onreadystatechange = function() {
+    // Ignore intermediate states; wait until done.
+    if (this.readyState !== XMLHttpRequest.DONE) {
+      return;
     }
-    req.onreadystatechange = function() {
-        var resp;
-        if (this.readyState === XMLHttpRequest.DONE) {
-            if (this.status === 200) {
-                if (this.responseText.trim().length === 0) {
-                    handler({});
-                    return;
-                }
-                try {
-                    resp = JSON.parse(this.responseText);
-                } catch(e) {
-                    handler({ 
-                        result: 'error', 
-                        msg: 'JSON.parse exception.\n' + this.responseText
-                    });
-                }
-                handler(resp);
-            } else {
-                handler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
-            }
-        }
-    };
-    req.open('POST', url);
-    req.setRequestHeader("Content-type", "application/json");
-    req.send(JSON.stringify(reqObj));
+
+    // If response code is other than 200 then assume serverside error.
+    if (this.status !== 200) {
+      handler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
+      return;
+    }
+
+    // If server sent no data, then call handler with empty object.
+    if (this.responseText.trim().length === 0) {
+      handler({});
+      return;
+    }
+
+    // Extract response object from JSON string and pass to callback.
+    let respObj = null;
+    try {
+      respObj = JSON.parse(this.responseText);
+    } catch(e) {
+      handler({ 
+        result: 'error', 
+        msg: 'JSON.parse exception.\n' + this.responseText
+      });
+    }
+    handler(respObj);
+  };
+
+  // Set the HTTP response message type to POST.
+  req.open('POST', url);
+
+  // Set the HTTP response message content type to JSON.
+  req.setRequestHeader("Content-type", "application/json");
+
+  // Convert the request object to a JSON string and send to server.
+  req.send(JSON.stringify(reqObj));
 }
 ~~~
