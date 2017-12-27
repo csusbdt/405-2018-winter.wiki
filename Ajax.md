@@ -6,8 +6,8 @@ The purpose of this assignment is to learn an alternative method of retrieving d
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
 
-Study and experiment with the following code.
-Place this code in a file named _ajax.js_ in the static folder.
+Place the following code in a file named _ajax.js_ in the static folder.
+Study and experiment with this code.
 
 ~~~
 // ajax.js
