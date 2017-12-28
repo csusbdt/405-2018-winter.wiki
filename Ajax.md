@@ -2,9 +2,18 @@
 
 The purpose of this assignment is to learn an alternative method of retrieving data from the server named _Ajax_.
 
-## Instructions
+## Reading
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
+
+## Extra Reading
+
+An important topic not dealt with by the sample code in this course is
+_cross-origin resource sharing (CORS)_.  A good explanation of this
+is on the Mozilla Developer Network website at
+[HTTP access control (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
+
+## Instructions
 
 Place the following code in a file named _ajax.js_ in the static folder.
 Study and experiment with this code.
