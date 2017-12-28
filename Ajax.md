@@ -6,6 +6,8 @@ The purpose of this assignment is to learn an alternative method of retrieving d
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
 
+Maybe include https://github.com/csusbdt/405-2015/wiki/JSON
+
 ## Extra Reading
 
 An important topic not dealt with by the sample code in this course is
