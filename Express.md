@@ -14,7 +14,7 @@ Rewrite the database app so that it relies on Express.
 Because Express has static content middleware built-in,
 the _st_ module is no longer needed so remove this from your code.
 
-Also, you should implement your own template engine and register with express.
+Also, you should implement your own template engine and register it with express.
 Read [Developing template engines for Express](http://expressjs.com/en/advanced/developing-template-engines.html).
 
 
