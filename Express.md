@@ -11,10 +11,12 @@ named [Express](https://www.npmjs.com/package/express).
 ## Instructions
 
 Rewrite the database app so that it relies on Express.
+
 Because Express has static content middleware built-in,
 the _st_ module is no longer needed so remove this from your code.
 
-Also, you should implement your own template engine and register it with express.
-Read [Developing template engines for Express](http://expressjs.com/en/advanced/developing-template-engines.html).
+Also, implement your own template engine and register it with express.
+See [Developing template engines for Express](http://expressjs.com/en/advanced/developing-template-engines.html)
+for details.
 
 
