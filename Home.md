@@ -27,4 +27,4 @@
 | database      | [[Database]]                                              |
 | express       | [[Express]] rewrite the app to use the express framework  |
 | ajax          | [[Ajax]] convert app to single-page, JSON                 |
-| https         | [[HTTPS]] convert and configure app to run over https     |
+| app           | [[App]] build an app                                      |
