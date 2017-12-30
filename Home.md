@@ -9,7 +9,7 @@
 
 ## Assignments
 
-|     __id__    |  __Notes__                                                | Points | Due date |
+|     __Id__    |  __Notes__                                                | Points | Due date |
 |---------------|-----------------------------------------------------------|--------|----------|
 | git           | [[Git]]                                                   | 10     | 2 days   |
 | review        | [[Review]]                                                | 10     | 2 days   |
