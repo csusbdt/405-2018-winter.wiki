@@ -30,9 +30,9 @@ from the command line to start the server.
 To test, go to http://localhost:8000/ in a browser.
 */
 
-var net = require('net');
+const net = require('net');
 
-var server = net.createServer();
+const server = net.createServer();
 
 /* 
    The following string is the HTTP response message returned
