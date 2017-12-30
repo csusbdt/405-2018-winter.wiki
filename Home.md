@@ -9,19 +9,19 @@
 
 ## Assignments
 
-|     __id__    |  __Notes__                                                | Points |
-|---------------|-----------------------------------------------------------|--------|
-| git           | [[Git]]                                                   | 10     |
-| review        | [[Review]]                                                | 10     |
-| http          | [[HTTP]]                                                  | 10     |
-| static        | [[Static Server]]                                         | 10     |
-| psql          | [[Psql]]                                                  | 10     |
-| pg            | [[Pg]]                                                    | 10     |
-| forms         | [[Forms]]                                                 | 10     |
-| sessions      | [[Sessions]]                                              | 10     |
-| login         | [[Login]]                                                 | 10     |
-| templates     | [[Templates]]                                             | 10     |
-| database      | [[Database]]                                              | 10     |
-| express       | [[Express]] rewrite the app to use the express framework  | 10     |
-| ajax          | [[Ajax]] convert app to single-page, JSON                 | 10     |
-| app           | [[App]] build an app                                      | 10     |
+|     __id__    |  __Notes__                                                | Points | Due date |
+|---------------|-----------------------------------------------------------|--------|----------|
+| git           | [[Git]]                                                   | 10     | 2 days   |
+| review        | [[Review]]                                                | 10     | 2 days   |
+| http          | [[HTTP]]                                                  | 10     | 3 days   |
+| static        | [[Static Server]]                                         | 10     | 3 days   |
+| psql          | [[Psql]]                                                  | 10     | |
+| pg            | [[Pg]]                                                    | 10     | |
+| forms         | [[Forms]]                                                 | 10     | |
+| sessions      | [[Sessions]]                                              | 10     | |
+| login         | [[Login]]                                                 | 10     | |
+| templates     | [[Templates]]                                             | 10     | |
+| database      | [[Database]]                                              | 10     | |
+| express       | [[Express]] rewrite the app to use the express framework  | 10     | |
+| ajax          | [[Ajax]] convert app to single-page, JSON                 | 10     | |
+| app           | [[App]] build an app                                      | 10     | |
