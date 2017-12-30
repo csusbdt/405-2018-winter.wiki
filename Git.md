@@ -22,3 +22,6 @@ then add __csusbdt__ as a collaborator with read/write access.
 ## Submission
 
 Send the TA and instructor an email with the url of your remote git repository.
+Use the following subject line in your email.
+
+__405: git assignment__
