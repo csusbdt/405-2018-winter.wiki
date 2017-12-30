@@ -88,6 +88,7 @@ do not use the http module.
 
 You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
+I recommend calling `net.createConnection(),` which returns a socket object.
 
 To test your client program against the server program you'll need two terminal windows;
 one to run the server and another to run the client.
