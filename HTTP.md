@@ -22,7 +22,7 @@ For each connecting client, the program prints the data it receives
 and then returns an HTTP response message that contains the word
 'hi' in an H1 element.
 
-Assuming this file is named 'server.js', run the following
+Assuming this file is named 'server.js', run the following 
 from the command line to start the server.
 
     node server.js
@@ -32,7 +32,7 @@ To test, go to http://localhost:8000/ in a browser.
 
 var net = require('net');
 
-var tcpserver = net.createServer();
+var server = net.createServer();
 
 /* 
    The following string is the HTTP response message returned
@@ -52,7 +52,7 @@ var response =
 	"\r\n" +                                // blank line
 	"<h1>hi</h1>";                          // message body (11 bytes)
 
-tcpserver.on('connection', (socket) => {
+server.on('connection', (socket) => {
 	console.log('Something connected to me.');
 	socket.on('data', (data) => {
 		console.log('Received from client:\n' + data);
@@ -60,7 +60,7 @@ tcpserver.on('connection', (socket) => {
 	});
 });
 
-tcpserver.listen(8000, () => {
+server.listen(8000, () => {
 	console.log('Open the following URL in browser:');
 	console.log('http://localhost:8000/');
 });
@@ -68,7 +68,7 @@ tcpserver.listen(8000, () => {
 
 ## Instructions
 
-Use Node.js to create a TCP client that connects to the TCP server given above,
+Use Node.js to create a TCP client named _client.js_ that connects to the TCP server given above,
 sends the following HTTP request message for the server's root resource ('/')
 and prints the response message from the server.
 
@@ -86,12 +86,18 @@ hence the additional carriage return line feed pair.
 You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
 
-Test your client with the server.
+To test your client program against the server program you'll need two terminal windows;
+one to run the server and another to run the client.
+Run the client as follows.
+
+~~~
+node client.js
+~~~
 
 ## Submission
 
 Create a folder in your repository named __http__ 
-to store the files for this assignment.
+to store the files for this assignment (server.js and client.js).
 
 After pushing your work into your remote repository,
 send an email to the course TA and instructor with the following subject line.
