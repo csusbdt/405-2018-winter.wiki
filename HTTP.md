@@ -85,10 +85,68 @@ hence the additional carriage return line feed pair.
 
 Use the Node.js net module to solve this problem;
 do not use the http module.
+You'll need the following in your code to access the the net module.
+
+~~~
+const net = require('net');
+~~~
 
 You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
 One what to do this is by calling `net.createConnection(),` which returns a socket object.
+Here is what this would look like to connect to your server listening to port 8000 on the localhost.
+(In the context of a running program, the term _localhost_ refers to the computer the program is running on.)
+
+~~~
+const socket = net.createConnection({
+  host: 'localhost',
+  port: 8000
+});
+~~~
+
+The above code creates a client TCP socket that will be connected to the running server.
+The connection is not made immediately when the above function runs
+but is made after the function returns.
+For this reason, you need to register event handlers with the socket
+to monitor state changes and take appropriate actions.
+The first event that should occur is the _connection_ event,
+which means the two-way communication channel (TCP) is established
+so that both sides may start sending and receiving data.
+In the HTTP protocol, after the two-way communication channel is established,
+the client should send the first message, called the _HTTP request message_.
+The following shows how this could be done.
+
+~~~
+socket.on('connect', () => {
+  const req =
+    'GET / HTTP/1.1  \r\n' +
+    'Host: localhost \r\n' +
+    '\r\n';
+  socket.end(req);  // Send req string and then close this side of the TCP socket.
+});
+~~~
+
+Node.js sockets emit events.
+To solve this problem, you can use the events named _connect_ and _data_.
+To register handlers for these events, you call the `on` method of the socket object.
+The following shows how to print the data received from the server when the _data_ event occurs.
+
+~~~
+socket.on('data', (chunk) => {
+  console.log(chunk);
+});
+~~~
+
+One thing to keep in mind is that a socket receives raw data bytes from the other side.
+For this reason, we need to interpret the received chunks as character data is some character encoding.
+The server code does not specify the character encoding....
+
+It is possible for the data event to occur multiple times for a single connection,
+which is why we use the name `chunk` for the callback parameter in the above code.
+
+
+
+
 
 To test your client program against the server program you'll need two terminal windows;
 one to run the server and another to run the client.
