@@ -4,25 +4,25 @@ The purpose of this assignment is to make sure that you are ready to work on the
 In this course, you need working knowledge on the following topics,
 which were covered in the prerequisite course _CSE 322 Web Page Programming_.
 
-## HTML
+__HTML__
 
 If you don't know the basics of HTML than you are not ready for this course.
 If you are weak on HTML, then you'll need to read up on it.
 Not too much time is needed for this.
 
-## CSS
+__CSS__
 
 CSS stands for cascading style sheets.
 You need to know what CSS is and how to use it in a Web page.
 However, you don't need mastery of the subject to complete this course.
 
-## DOM
+__DOM__
 
 DOM stands for document object model;
 it is a term that refers to the API available to Javascript running in a Web page.
 I recommend that you review this simple [[DOM]] [DOM Tutorial](https://dom-tutorials.appspot.com/).
 
-## Javascript
+__Javascript__
 
 Javascript is the language browsers support to create dynamic Web pages.
 In the form of Node.js, Javascript is also a server-side language that can be used
@@ -35,3 +35,16 @@ can use to better understand Javascript.
 
 Developing mastery of Javascript is essential for this course.
 You may want to spend additional time to study Javascript.
+
+## Instructions
+
+Create a folder in your repository named __review__ 
+to store the files for this assignment.
+
+Create a Web page that contains a button that when clicked 
+toggles the visibility on and off of a div element with some content.
+
+After pushing your work into your remote repository,
+send an email to the course TA and instructor with the following subject line:
+
+__405: review assignment__
