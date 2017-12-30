@@ -45,6 +45,6 @@ Create a Web page that contains a button that when clicked
 toggles the visibility on and off of a div element with some content.
 
 After pushing your work into your remote repository,
-send an email to the course TA and instructor with the following subject line:
+send an email to the course TA and instructor with the following subject line.
 
 __405: review assignment__
