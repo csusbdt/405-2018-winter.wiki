@@ -77,3 +77,13 @@ You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
 
 Test your client with the server.
+
+## Instructions
+
+Create a folder in your repository named __server__ 
+to store the files for this assignment.
+
+After pushing your work into your remote repository,
+send an email to the course TA and instructor with the following subject line.
+
+__405: server assignment__
