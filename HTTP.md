@@ -21,6 +21,13 @@ This program listens to TCP socket connections on port 8000.
 For each connecting client, the program prints the data it receives
 and then returns an HTTP response message that contains the word
 'hi' in an H1 element.
+
+Assuming this file is named 'server.js', run the following
+from the command line to start the server.
+
+    node server.js
+
+To test, go to http://localhost:8000/ in a browser.
 */
 
 var net = require('net');
