@@ -12,6 +12,7 @@
 |     __id__    |  __Notes__                                                | Points |
 |---------------|-----------------------------------------------------------|--------|
 | git           | [[Git]]                                                   | 10     |
+| review        | [[Review]]                                                | 10     |
 | html          | Review as needed.                                         |        |
 | css           | Review as needed.                                         |        |
 | dom           | Review as needed. [[DOM]] [DOM Tutorial](https://dom-tutorials.appspot.com/) | |
