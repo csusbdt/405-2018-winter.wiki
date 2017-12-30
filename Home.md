@@ -13,7 +13,7 @@
 |---------------|-----------------------------------------------------------|--------|
 | git           | [[Git]]                                                   | 10     |
 | review        | [[Review]]                                                | 10     |
-| tcp-server    | [[TCP Server]]                                            | 10     |
+| tcp           | [[TCP Server]]                                            | 10     |
 | static        | [[Static Server]]                                         | 10     |
 | psql          | [[Psql]]                                                  | 10     |
 | pg            | [[Pg]]                                                    | 10     |
