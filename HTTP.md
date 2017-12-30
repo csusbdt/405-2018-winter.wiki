@@ -83,6 +83,9 @@ the HTTP request line is terminated by a carriage return (\r) line feed (\n) com
 Also note that a blank line follows the request line,
 hence the additional carriage return line feed pair.
 
+Use the Node.js net module to solve this problem;
+do not use the http module.
+
 You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
 
