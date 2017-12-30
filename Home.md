@@ -13,10 +13,6 @@
 |---------------|-----------------------------------------------------------|--------|
 | git           | [[Git]]                                                   | 10     |
 | review        | [[Review]]                                                | 10     |
-| html          | Review as needed.                                         |        |
-| css           | Review as needed.                                         |        |
-| dom           | Review as needed. [[DOM]] [DOM Tutorial](https://dom-tutorials.appspot.com/) | |
-| javascript    | Review as needed. [Modern Javascript Tutorial](https://javascript.info/) | |
 | tcp-server    | [[TCP Server]]                                            | 10     |
 | static        | [[Static Server]]                                         | 10     |
 | psql          | [[Psql]]                                                  | 10     |
