@@ -2,7 +2,7 @@
 
 The purpose of this assignment is to learn how Web browsers and servers communicate with the Hypertext Transport Protocol (HTTP).
 
-## Instructions
+## Reading
 
 Read the following:
 
@@ -59,7 +59,9 @@ tcpserver.listen(8000, () => {
 });
 ~~~
 
-Create a TCP client that connects to the TCP server,
+## Instructions
+
+Use Node.js to create a TCP client that connects to the TCP server given above,
 sends the following HTTP request message for the server's root resource ('/')
 and prints the response message from the server.
 
@@ -69,7 +71,8 @@ Host: localhost \r\n
 \r\n
 ~~~
 
-Note that in the client's HTTP request message above, the HTTP request line is terminated by a carriage return (\r) line feed (\n) combination.
+Note that in the client's HTTP request message above, 
+the HTTP request line is terminated by a carriage return (\r) line feed (\n) combination.
 Also note that a blank line follows the request line,
 hence the additional carriage return line feed pair.
 
@@ -78,7 +81,7 @@ In particular, you will need to read about the [net module](https://nodejs.org/d
 
 Test your client with the server.
 
-## Instructions
+## Submission
 
 Create a folder in your repository named __http__ 
 to store the files for this assignment.
