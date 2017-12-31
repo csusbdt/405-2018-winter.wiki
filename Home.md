@@ -24,4 +24,4 @@
 | database      | [[Database]]                                              | 10     | |
 | express       | [[Express]] rewrite the app to use the express framework  | 10     | |
 | ajax          | [[Ajax]] convert app to single-page, JSON                 | 10     | |
-| app           | [[App]] build an app                                      | 10     | |
+| app           | [[App]] build an app                                      | 10     | 10 days |
