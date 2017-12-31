@@ -66,35 +66,21 @@ function setSessionCookie(res, sessionId) {
 ~~~
 
 The above module exports a single function: `getSession`.
-
-
-## Hint
-
-This problem can take a while to solve.  To save you time, you can optionally use
-the following code to extract a session id.
+To access this functionality, you need to add a require command to your main server code as follows.
 
 ~~~
-// Returns session id from the incoming HTTP message headers.
-// Returns null if session id is not present.
-function extractSessionId(req) {
-  if (!req.headers.cookie) return null;
-  let i = req.headers.cookie.indexOf('sessionId=') + 'sessionId='.length;
-  if (i == -1) return null;
-  let c = req.headers.cookie.substr(i);
-  let j = c.indexOf(';');
-  if (j == -1) return c;
-  return '' + c.substr(0, i);
-}
+const sessions = require('./sessions');
 ~~~
 
-You can also use the following code to set session cookies.
+From this point, you can access session objects with the following.
 
 ~~~
-function setSessionCookie(res, sessionId) {
-  let cookie = 'sessionId=' + sessionId;
-  res.setHeader('Set-Cookie', [cookie]);
-}
+let session = sessions.getSession(req, res);
 ~~~
+
+The getSessions function will always return a session object
+and will set the necessary set-cookie header in the response object `res` 
+when a new session is created.
 
 ## Submission
 
