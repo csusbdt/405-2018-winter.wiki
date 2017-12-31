@@ -11,6 +11,12 @@ Create folder named _pg_ to contain the work you do on this assignment.
 
 ## Instructions
 
+Create a database named _pg_ for this assignment.
+
+~~~
+createdb pg
+~~~
+
 We will use a Node.js module named _pg_ to issue commands to the database and receive their results.
 Do the following to install the pg module.
 
