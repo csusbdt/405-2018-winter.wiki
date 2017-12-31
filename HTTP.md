@@ -34,6 +34,12 @@ const net = require('net');
 
 const server = net.createServer();
 
+server.listen(8000, () => {
+  console.log('Open the following URL in browser:');
+  console.log('http://localhost:8000/');
+  console.log('');
+});
+
 /* 
    The following string is the HTTP response message returned
    to connecting clients (browsers).  The structure of an HTTP response
@@ -45,7 +51,7 @@ const server = net.createServer();
    In an HTTP response message, a blank line ends 
    the msg header and starts the msg body.
 */
-var response = 
+const response = 
   'HTTP/1.1 200 OK'          + '\r\n' +  // status line
   'Content-length: 11'       + '\r\n' +  // general header
   'Content-type: text/html'  + '\r\n' +  // general header
@@ -58,11 +64,6 @@ server.on('connection', (socket) => {
     console.log('Received from client:\n' + data);
     socket.end(response); // Send response and close connection.
   });
-});
-
-server.listen(8000, () => {
-  console.log('Open the following URL in browser:');
-  console.log('http://localhost:8000/');
 });
 ~~~
 
