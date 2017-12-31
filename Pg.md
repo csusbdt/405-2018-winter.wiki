@@ -129,8 +129,8 @@ The notation `::text` informs the query function that the value is a string
 and so should appear within apostrophes.
 To avoid SQL injection attacks, any apostrophes inside the string are escaped.
 
-
-__CONTINUE FROM HERE__
+You'll need to provide an implementation of _insertB_ and any other functions needed to 
+recreate the database operations you performed in the [[psql]] assignment.
 
 ## Submission
 
