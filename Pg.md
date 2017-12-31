@@ -58,6 +58,78 @@ pool.on('error', (err, client) => {
 
 Other connection pool events are not needed for our purposes.
 
+The following code shows how to acquire a database connection from the connection pool.
+Notice that the process requires that a callback be passed to the _connect_ function of the
+pool object because setting up a connection is a slow process.
+When the callback runs, it passes the "client" connection as well as a done function
+to _createTest_, which will create a table named _test_.
+
+~~~
+// Get a database connection for the pool.
+pool.connect((err, client, done) => {
+  if (err) throw err;
+  createTest(client, done);
+} 
+~~~
+
+The _done_ function in the above code needs to be called after you are
+finished with the connection in order to return the connection back into the pool of available connections.
+In our test code this doesn't matter, but in application code
+it is essential to call _done_ otherwise you will eventually exhaust the pool of connections
+and clients will end up waiting forever for a connection to become available.
+
+The following code is an implementation of the createTest function called above.
+
+~~~
+// Create table test.
+function createTest(client, done) {
+  const q = 'create table test (            ' +
+            '  id varchar(255) primary key, ' +
+            '  x integer                    ' +
+            ')                              ';
+  client.query(q, (err) => {
+    if (err) throw err; else insertA(client, done);
+  });
+}
+~~~
+
+Similar to the connect function, the query function takes a callback
+because executing SQL queries is relatively slow.
+The callback is called when the SQL query completes;
+and it is then that we call the next function _insertA_,
+which will insert a user named __a__ in the test table.
+
+The following code shows an implementation of _insertA_,
+which simply calls insertB when its operation completes.
+Notice that it calls _insertRow_ to do the actual insertion.
+
+~~~
+function insertA(client, done) {
+  insertRow(client, 'a', 1, () => {
+    insertB(client, done);
+  });
+}
+~~~
+
+The purpose of _insertRow_ is to provide a function that will insert specific values into the test table.
+
+~~~
+function insertRow(client, id, x, cb) { 
+  client.query("insert into test values ($1::text, $2)", [id, x], (err) => {
+    if (err) throw err; else cb();
+  });
+}
+~~~
+
+The function _insertRow_ inserts a new row into the test table 
+with values _id_ and _x_.
+Study the code to see how placeholders `$1::text` and `$2` are replaced
+by _id_ and _x_ passed with an array.
+The notation `::text` informs the query function that the value is a string
+and so should appear within apostrophes.
+To avoid SQL injection attacks, any apostrophes inside the string are escaped.
+
+
 __CONTINUE FROM HERE__
 
 ## Submission
@@ -66,3 +138,5 @@ Place files in a folder named _pg_.
 After pushing to your remote repository, send an email to the TA and instructor with the following subject line.
 
 __405: pg assignment__
+
+Include your name and the link to your repository in the email.
