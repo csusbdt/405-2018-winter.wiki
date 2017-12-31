@@ -16,7 +16,7 @@
 | http          | [[HTTP]]                                                  | 10     | 5 days   |
 | static        | [[Static Server]]                                         | 10     | 4 days   |
 | psql          | [[Psql]]                                                  | 10     | 4 days   |
-| pg            | [[Pg]]                                                    | 10     | todo |
+| pg            | [[Pg]]                                                    | 10     | 4 days   |
 | forms         | [[Forms]]                                                 | 10     | |
 | sessions      | [[Sessions]]                                              | 10     | |
 | login         | [[Login]]                                                 | 10     | |
