@@ -162,10 +162,10 @@ Create an alternative server based on the [http module](https://nodejs.org/api/h
 For each request received, have the server send the following content.
 
 ~~~
-const html = 
-  "<html>"                          +
+const html =
+  "<html>"                           +
   "<head><title>405</title></head>"  +
-  "<body><h1>hi</h1></body>"        +
+  "<body><h1>hi</h1></body>"         +
   "</html>";
 ~~~
 
@@ -176,6 +176,9 @@ res.setHeader('Content-Type', 'text/html');
 ~~~
 
 Place this server code in a file named _server2.js_.
+
+Note that the http server will automatically add a content length header
+for you but it will not automatically add the correct content type header.
 
 You may want to read [the Synopsis page](http://nodejs.org/api/synopsis.html)
 and [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/).
