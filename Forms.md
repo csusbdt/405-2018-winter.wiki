@@ -97,16 +97,9 @@ console.log(form);
 
 __problem 2__
 
-Extend the Web application to include examples of the following elements:
+Extend the Web application to include an example of radio buttons.
 
-* text box
-* password
-* select (from a drop down list)
-* radio buttons
-* textarea
-
-For each form element you test, make sure that you display the user choices,
-similar to the checkbox problem.
+Make sure that you display the user choice, similar to the checkbox problem.
 
 ## Submission
 
