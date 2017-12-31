@@ -69,7 +69,7 @@ to _createTest_, which will create a table named _test_.
 pool.connect((err, client, done) => {
   if (err) throw err;
   createTest(client, done);
-} 
+}); 
 ~~~
 
 The _done_ function in the above code needs to be called after you are
