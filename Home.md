@@ -14,7 +14,7 @@
 | git           | [[Git]]                                                   | 10     | 2 days   |
 | review        | [[Review]]                                                | 10     | 2 days   |
 | http          | [[HTTP]]                                                  | 10     | 5 days   |
-| static        | [[Static Server]]                                         | 10     | |
+| static        | [[Static Server]]                                         | 10     | 4 days   |
 | psql          | [[Psql]]                                                  | 10     | |
 | pg            | [[Pg]]                                                    | 10     | |
 | forms         | [[Forms]]                                                 | 10     | |
