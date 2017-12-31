@@ -17,7 +17,7 @@
 | static        | [[Static Server]]                                         | 10     | 4 days   |
 | psql          | [[Psql]]                                                  | 10     | 4 days   |
 | pg            | [[Pg]]                                                    | 10     | 4 days   |
-| forms         | [[Forms]]                                                 | 10     | |
+| forms         | [[Forms]]                                                 | 10     | 4 days   |
 | sessions      | [[Sessions]]                                              | 10     | |
 | login         | [[Login]]                                                 | 10     | |
 | templates     | [[Templates]]                                             | 10     | |
