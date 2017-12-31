@@ -13,8 +13,8 @@
 |---------------|-----------------------------------------------------------|--------|----------|
 | git           | [[Git]]                                                   | 10     | 2 days   |
 | review        | [[Review]]                                                | 10     | 2 days   |
-| http          | [[HTTP]]                                                  | 10     | 3 days   |
-| static        | [[Static Server]]                                         | 10     | 3 days   |
+| http          | [[HTTP]]                                                  | 10     | 2 days   |
+| static        | [[Static Server]]                                         | 10     | |
 | psql          | [[Psql]]                                                  | 10     | |
 | pg            | [[Pg]]                                                    | 10     | |
 | forms         | [[Forms]]                                                 | 10     | |
