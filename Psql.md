@@ -2,6 +2,8 @@
 
 The purpose of this assignment is to learn about relational databases and how to use a relational database called [PostgreSQL](http://www.postgresql.org).  See [How to pronounce PostgreSQL?](http://www.postgresql.org/files/postgresql.mp3)
 
+In case this is useful to you, here is [an old presentation I gave on a similar assignment](http://youtu.be/mpuvMrbl6Sw).
+
 ## Setup
 
 This assignment requires that you have access to a PostgreSQL database. 
@@ -71,7 +73,7 @@ make install
 ~/postgres/bin/pg_ctl  -D ~/postgres/data/ stop 
 ~~~~
 
-## Study
+## Instructions
 
 To become familiar with the SQL language, read [the PostgreSQL documentation](https://www.postgresql.org/docs/10/static/index.html).
 
@@ -97,12 +99,12 @@ You may also find the following psql commands useful; these are not standard SQL
 \q                -- quit
 ~~~
 
-To practice these operations, you need a database to work on.  The following shows how to create a database called _sam_ from the operating system command line.
+Create a database called _sam_ as follows.
 
     createdb sam
 
 Create file _sam.sql_ that contains a script that demonstrates the 6 operations listed above.
-You should be able to run this script as follows (assuming you created a database named _sam_).
+You should be able to run this script as follows.
 
     psql sam -f sam.sql
 
@@ -137,10 +139,6 @@ The following command shows how to delete the sam database.
 ~~~
 dropdb sam
 ~~~
-
-## Video
-
-* [Old presentation I gave on a similar assignment](http://youtu.be/mpuvMrbl6Sw)
 
 ## Submission
 
