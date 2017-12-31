@@ -82,7 +82,42 @@ From this point, you can access session objects with the following.
 let session = sessions.getSession(req, res);
 ~~~
 
+One possible solution is to place the color picking form in a static file named _color.html_
+and generate HTML for requests to the root resource sing something like the following.
 
+~~~
+    let session = sessions.getSession(req, res);
+    if (session.color === undefined) session.color = '000000';
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/html');
+    res.end(
+      '<p style="color: #' + session.color + '">Hello</p>\n' +
+      '<p><a href="color.html">Pick color</a></p>'
+    );
+~~~
+
+When the user submits the form in color.html, you can process it with something
+like the following.
+
+~~~
+function handleColor(req, res) {
+  let body = ''; 
+  req.on('data', (chunk) => {
+    body += chunk;
+  });
+  req.on('end', () => {
+    let form = qs.parse(body);
+    let session = sessions.getSession(req, res);
+    session.color = form.color;
+    res.statusCode = 301;
+    res.setHeader('Location', '/');
+    res.end();
+  });
+}
+~~~
+
+After the color handler sets the chosen color in the session,
+it redirects the browser back to the root location.
 
 ## Submission
 
