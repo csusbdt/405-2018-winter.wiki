@@ -133,20 +133,19 @@ The following shows how to print the data received from the server when the _dat
 
 ~~~
 socket.on('data', (chunk) => {
-  console.log(chunk);
+  console.log(chunk.toString('utf8'));
 });
 ~~~
 
-One thing to keep in mind is that a socket receives raw data bytes from the other side.
-For this reason, we need to interpret the received chunks as character data is some character encoding.
-The server code does not specify the character encoding....
-
 It is possible for the data event to occur multiple times for a single connection,
 which is why we use the name `chunk` for the callback parameter in the above code.
-
-
-
-
+Also, the data received is raw bytes.
+We use the toString function of the chunk object to convert to a printable string.
+In Web programming the most common character encoding is UTF-8,
+which is the encoding used by default by our server.
+For this reason, in the above code,
+we call the toString function on the chunk object
+while specifying the UTF-8 character encoding to use.
 
 To test your client program against the server program you'll need two terminal windows;
 one to run the server and another to run the client.
