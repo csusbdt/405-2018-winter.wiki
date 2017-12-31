@@ -160,15 +160,13 @@ __problem__
 
 Create an alternative server based on the [http module](https://nodejs.org/api/http.html).
 You may want to read [the Synopsis page](http://nodejs.org/api/synopsis.html)
-and do the experiment described in it.
-
-Also, you could read [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
-to imrove your understanding.
+and [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/).
+Place this server code in a file named _server2.js_.
 
 ## Submission
 
 Create a folder in your repository named __http__ 
-to store the files for this assignment (server.js and client.js).
+to store the files for this assignment (server.js, client.js, server2.js).
 
 After pushing your work into your remote repository,
 send an email to the course TA and instructor with the following subject line.
