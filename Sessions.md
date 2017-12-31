@@ -51,3 +51,12 @@ function setSessionCookie(res, sessionId) {
   res.setHeader('Set-Cookie', [cookie]);
 }
 ~~~
+
+## Submission
+
+Place files in a folder named _sessions_.
+After pushing to your remote repository, send an email to the TA and instructor with the following subject line.
+
+__405: sessions assignment__
+
+Include your name and the link to your repository in the email.
