@@ -6,7 +6,7 @@ The purpose of this assignment is to learn about relational databases and how to
 
 Create a folder named _psql_ for this assignment.
 When you have completed this assignment, you should have a single file in this folder
-named _examples.sql_.
+named _sam.sql_.
 
 ## Setup
 
@@ -107,16 +107,14 @@ To practice these operations, you need a database to work on.  The following sho
 
     createdb sam
 
-Create file _examples.sql_ that contains a script that demonstrates the 6 operations listed above.
+Create file _sam.sql_ that contains a script that demonstrates the 6 operations listed above.
 You should be able to run this script as follows (assuming you created a database named _sam_).
 
-    psql -h localhost -d sam -f examples.sql
+    psql sam -f sam.sql
 
 Here are my example commands for this exercise.
 
 ~~~
-drop table test;
-
 create table test (
         id varchar(255) primary key,
         x integer
@@ -137,6 +135,13 @@ select * from test;
 delete from test where id='b';
 
 select * from test;
+~~~
+
+During testing you may want to delete the database to retry your script.
+The following command shows how to delete the sam database.
+
+~~~
+dropdb sam
 ~~~
 
 ## Video
