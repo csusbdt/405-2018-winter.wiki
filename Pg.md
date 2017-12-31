@@ -46,6 +46,20 @@ The following code shows how to create a pool of database connections.
 const pool = new pg.Pool();
 ~~~
 
+The connection pool object is an event emitter.
+The following code shows one way to respond to is the error event.
+
+~~~
+pool.on('error', (err, client) => {
+  console.log(err.stack);
+  process.exit(-1);
+});
+~~~
+
+Other connection pool events are not needed for our purposes.
+
+
+
 ## Submission
 
 Place files in a folder named _pg_.
