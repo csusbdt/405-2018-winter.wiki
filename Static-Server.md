@@ -20,18 +20,12 @@ const st = require('st');
 const port = 8000;
 
 var mount = st({
-        path: 'public/',
-        index: 'index.html'
+  path: 'public/',
+  index: 'index.html'
 });
 
 const server = http.createServer((req, res) => {
-        if (req.url === '/hi') {
-                res.statusCode = 200;
-                res.setHeader('Content-Type', 'text/plain');
-                res.end('Hello\n');
-        } else {
-                mount(req, res);
-        }
+  mount(req, res);
 });
 
 server.listen(port, () => {
@@ -39,7 +33,9 @@ server.listen(port, () => {
 });
 ~~~
 
-__problem__
+Place the above code in a server named _server.js_.
+
+__problem 1__
 
 Add content to the public folder and go to http://localhost:8000/ to test that the server is working correctly.
 
@@ -47,10 +43,32 @@ Include an `img` element in one of your pages that refers to an image file in th
 
 Use an external style sheet to style the web pages.
 
+__problem 2__
+
+Intercept requests for the path __/hi__ and return the following html instead of
+letting st handle the request.
+
+~~~
+<div>You requested /hi.</div>
+~~~
+
+The `url` property of the `req` object passed into your request handler
+provides the path requested by the user.
+You can use this in an _if_ statement as follows.
+
+~~~
+if (req.url === '/hi') {
+  // ...
+}
+~~~
+
+Place your revised server code in a file named _server2.js__.
+
 ## Submission
 
-Place assignment files in a folder named _static_.
-Send an email to the TA and instructor with the following subject line.
+Place assignment files and public folder in a folder named _static_ in your repository.
+After pushing your code to your remote repository,
+send an email to the TA and instructor with the following subject line.
 
 __405: static assignment__
 
