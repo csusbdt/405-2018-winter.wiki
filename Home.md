@@ -15,7 +15,7 @@
 | review        | [[Review]]                                                | 10     | 2 days   |
 | http          | [[HTTP]]                                                  | 10     | 5 days   |
 | static        | [[Static Server]]                                         | 10     | 4 days   |
-| psql          | [[Psql]]                                                  | 10     | |
+| psql          | [[Psql]]                                                  | 10     | 4 days   |
 | pg            | [[Pg]]                                                    | 10     | |
 | forms         | [[Forms]]                                                 | 10     | |
 | sessions      | [[Sessions]]                                              | 10     | |
