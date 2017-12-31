@@ -86,8 +86,9 @@ When the user submits the form, the server replies with something like the follo
 Flavors checked: vanilla strawberry
 ~~~
 
-__problem 2__
+See [HTML form examples](http://www.html.am/html-codes/forms/) for example of checkboxes.
 
+__problem 2__
 
 Extend the Web application to include examples of the following elements:
 
