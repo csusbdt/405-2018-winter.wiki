@@ -24,6 +24,50 @@ Solve this problem using HTTP cookies and the Node.js API;
 do not use a third party module to set and get session cookies.
 (Note: anything you get using _npm_ is a third party module.)
 
+You can optionally use the following session handling module.
+Place this in a file named _sessions.js_.
+
+~~~
+exports.getSession = getSession;
+
+let sessions = {};
+
+function getSession(req, res) {
+  let sessionId = extractSessionId(req);
+  if (sessionId === null || !sessions[sessionId]) {
+    sessionId = createSessionId();
+    setSessionCookie(res, sessionId);
+    sessions[sessionId] = {
+      buttonClicks: 0
+    };
+  }
+  return sessions[sessionId];
+}
+
+function extractSessionId(req) {
+  if (!req.headers.cookie) return null;
+  let i = req.headers.cookie.indexOf('sessionId=') + 'sessionId='.length;
+  if (i == -1) return null;
+  let c = req.headers.cookie.substr(i);
+  let j = c.indexOf(';');
+  if (j == -1) return c; 
+  return '' + c.substr(0, i);
+}
+
+function createSessionId() {
+  sessionId = '' + Math.random();
+  return sessionId;
+}
+
+function setSessionCookie(res, sessionId) {
+  let cookie = 'sessionId=' + sessionId;
+  res.setHeader('Set-Cookie', [cookie]);
+}
+~~~
+
+The above module exports a single function: `getSession`.
+
+
 ## Hint
 
 This problem can take a while to solve.  To save you time, you can optionally use
