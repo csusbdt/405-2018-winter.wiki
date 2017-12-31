@@ -20,6 +20,20 @@ Do the following to install the pg module.
 
 Write a Node.js program to perform the same database operations that you accomplished in the [psql](psql) assignment with the script to create, populate and test a PostgreSQL database.
 
+You will need to load the pg module as follows.
+
+~~~
+const pg = require('pg');
+~~~
+
+The pg module determines database from environmental variable named `PGDATABASE`.
+You can either set this in your environment when you run the program
+or add this variable to `process.env` inside your program as follows.
+
+~~~
+process.env.PGDATABASE = 'psql';
+~~~
+
 ## Submission
 
 Place files in a folder named _pg_.
