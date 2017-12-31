@@ -22,8 +22,12 @@ Add a file to the public folder that contains the following form.
 ~~~
 
 Add code to your server so that when it receives requests for `/test`,
-it prints the entire request message (headers and body).
-This will let us study how the browser sends the form data.
+it returns an HTML document that says _Hello, [firstname] [lastname]_,
+where _[firstname]_ is replaced by the first name entered into the form
+and _[lastname]_ is replaced by the last name entered into the form.
+
+
+
 
 To solve this problem, you will need to use the Node.js documentation.
 In particular, you will need to study [http.IncomingMessage](https://nodejs.org/dist/latest-v9.x/docs/api/http.html#http_class_http_incomingmessage).
