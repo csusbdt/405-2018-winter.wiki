@@ -34,6 +34,18 @@ or add this variable to `process.env` inside your program as follows.
 process.env.PGDATABASE = 'psql';
 ~~~
 
+It's possible to create individual database connections
+but in a production environment you should use a pool of
+reusable connections.
+A connection pool is advisable because it avoids repeating the work
+needed to establish database connections and it allows
+the application to service multiple clients at the same time.
+The following code shows how to create a pool of database connections.
+
+~~~
+const pool = new pg.Pool();
+~~~
+
 ## Submission
 
 Place files in a folder named _pg_.
