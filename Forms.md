@@ -7,7 +7,8 @@ The purpose of this activity is to understand HTML form data submission.
 Read the following:
 
 * [Introduction to the server side](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction)
-* [Sending form data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Sending_and_retrieving_form_data) to get an overview of the process.
+* [Sending form data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Sending_and_retrieving_form_data)
+* [HTML form examples](http://www.html.am/html-codes/forms/)
 
 Use the server you developed for the [Static server](Static server) assignment as a foundation for doing this assignment.
 
@@ -29,6 +30,8 @@ and _[lastname]_ is replaced by the last name entered into the form.
 The following function can be used to process the form submission.
 
 ~~~
+const qs = require('querystring');
+
 function handleFormTest(req, res) {
   console.log('\nForm data received:\n');
   console.log(req.headers);
@@ -54,52 +57,23 @@ Because the data can be read from the incoming stream as a series of chunks,
 we declare a variable named `body` and append onto it each chunk that comes in.
 
 After the last chunk arrives, the _end_ event fires.
-In the end event handler, we call the _parse_ function of the querystring module
-to extract the form data from the body of the request message.
-When you examine the request headers, you will see that the browser set
+In the end event handler, we call the _parse_ function of the 
+[querystring](https://nodejs.org/dist/latest-v9.x/docs/api/querystring.html) module
+to extract the form data from the body of the request message 
+and use this data to construct and send a response to the browser.
+
+When you examine the request headers printed by the above code, you will see that the browser set
 the content type of the request message body to _application/x-www-form-urlencoded_.
 This is the default content type used for form data submission when the user does not
 upload a file.  For file uploads, content type _multipart/form-data_ is used.
-The querystring module knows how to extract data from messages 
-with content type _application/x-www-form-urlencoded_.
+To better understand this process, you should study [http.IncomingMessage](https://nodejs.org/dist/latest-v9.x/docs/api/http.html#http_class_http_incomingmessage).  Also see [MDN on the HTTP Post method](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST).
 
+> __Tip:__ Make sure you turn off browser caching when testing your application 
+> so that you are not using stale data.
 
+__problem 1__
 
-To solve this problem, you will need to use the Node.js documentation.
-In particular, you will need to study [http.IncomingMessage](https://nodejs.org/dist/latest-v9.x/docs/api/http.html#http_class_http_incomingmessage).
-
-Note that IncomingMessage implements the [stream.Readable](https://nodejs.org/dist/latest-v9.x/docs/api/stream.html#stream_class_stream_readable) interface.
-This means you can access the message data by listening to the `data` event.
-
-~~~
-req.on('data', (chunk) => {
-  console.log(chunk.toString());
-});
-~~~
-
-__Tip:__ Make sure you turn off browser caching when testing your application
-so that you are not using stale data.
-
-Observe the _Content-type_ header in the request message.
-My browser sets this to `application/x-www-form-urlencoded`.
-However, other content types are supported.  See [MDN on the HTTP Post method](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST).
-
-Use the [querystring](https://nodejs.org/dist/latest-v9.x/docs/api/querystring.html)
-module to parse the form data and use the result to create a response 
-that says "Hello, _firstname_ _lastname_" to the user.
-
-Extend the form to include examples of the following elements:
-
-* text box
-* password
-* select (from a drop down list)
-* checkboxes
-* radio buttons
-* textarea
-
-When the user submits the form, the server should parse the form data
-and return a Web page to the browser that shows the data values submitted through the form.
-For example, suppose you include the following checkboxes in the form:
+Add the following checkboxes to the form.
 
 Flavors:  
 [ ] chocolate  
@@ -112,10 +86,21 @@ When the user submits the form, the server replies with something like the follo
 Flavors checked: vanilla strawberry
 ~~~
 
+__problem 2__
+
 For each form element you test, make sure that you display the user choices,
 similar to the above.
 
 For a brief overview, see [HTML form examples](http://www.html.am/html-codes/forms/).
+
+Extend the form to include examples of the following elements:
+
+* text box
+* password
+* select (from a drop down list)
+* radio buttons
+* textarea
+
 
 ## Submission
 
