@@ -31,7 +31,7 @@ You can either set this in your environment when you run the program
 or add this variable to `process.env` inside your program as follows.
 
 ~~~
-process.env.PGDATABASE = 'psql';
+process.env.PGDATABASE = 'pg';
 ~~~
 
 It's possible to create individual database connections
