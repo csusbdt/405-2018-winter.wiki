@@ -48,3 +48,5 @@ After pushing your work into your remote repository,
 send an email to the course TA and instructor with the following subject line.
 
 __405: review assignment__
+
+Include your name and the link to your repository in the email.
