@@ -156,6 +156,15 @@ Run the client as follows.
 node client.js
 ~~~
 
+__problem__
+
+Create an alternative server based on the [http module](https://nodejs.org/api/http.html).
+You may want to read [the Synopsis page](http://nodejs.org/api/synopsis.html)
+and do the experiment described in it.
+
+Also, you could read [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
+to imrove your understanding.
+
 ## Submission
 
 Create a folder in your repository named __http__ 
