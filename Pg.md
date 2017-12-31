@@ -11,11 +11,11 @@ To complete this assignment, you will need to refer to the [documentation of the
 
 Create folder named _pg_ to contain the work you do on this assignment.
 
-_Suggestion:_ Copy your app server code from the static assignment to the read folder as a starting point.
+_Suggestion:_ Copy your app server code from the static assignment as a starting point.
 
 ## Install Database Driver
 
-We will use a Node.js module named _pg_ to issue commands to the database and receiving their results.
+We will use a Node.js module named _pg_ to issue commands to the database and receive their results.
 Do the following to install the pg module.
 
     npm install pg
