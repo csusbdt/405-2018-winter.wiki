@@ -2,12 +2,6 @@
 
 The purpose of this assignment is to learn about relational databases and how to use a relational database called [PostgreSQL](http://www.postgresql.org).  See [How to pronounce PostgreSQL?](http://www.postgresql.org/files/postgresql.mp3)
 
-## Assignment Folder
-
-Create a folder named _psql_ for this assignment.
-When you have completed this assignment, you should have a single file in this folder
-named _sam.sql_.
-
 ## Setup
 
 This assignment requires that you have access to a PostgreSQL database. 
@@ -147,3 +141,16 @@ dropdb sam
 ## Video
 
 * [Old presentation I gave on a similar assignment](http://youtu.be/mpuvMrbl6Sw)
+
+## Submission
+
+Create a folder named _psql_ for this assignment.
+When you have completed this assignment, you should have a single file in this folder
+named _sam.sql_.
+After your work is pushed into your remote repository,
+send an email to the TA and instructor with the following subject line.
+
+~~~
+405: psql assignment
+~~~
+
