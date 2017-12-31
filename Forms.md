@@ -21,8 +21,9 @@ Add a file to the public folder that contains the following form.
 </form>
 ~~~
 
-Add code to your server so that it detects requests for `/test`.
-To see how the browser sends the form data, add code to print the entire request message (headers and body) when you receive a message for `/test`.
+Add code to your server so that when it receives requests for `/test`,
+it prints the entire request message (headers and body).
+This will let us study how the browser sends the form data.
 
 To solve this problem, you will need to use the Node.js documentation.
 In particular, you will need to study [http.IncomingMessage](https://nodejs.org/dist/latest-v9.x/docs/api/http.html#http_class_http_incomingmessage).
@@ -75,4 +76,13 @@ For each form element you test, make sure that you display the user choices,
 similar to the above.
 
 For a brief overview, see [HTML form examples](http://www.html.am/html-codes/forms/).
+
+## Submission
+
+Place files in a folder named _forms_.
+After pushing to your remote repository, send an email to the TA and instructor with the following subject line.
+
+__405: forms assignment__
+
+Include your name and the link to your repository in the email.
 
