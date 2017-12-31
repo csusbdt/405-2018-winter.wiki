@@ -46,23 +46,23 @@ const server = net.createServer();
    the msg header and starts the msg body.
 */
 var response = 
-	"HTTP/1.1 200 OK"          + "\r\n" +   // status line
-	"Content-length: 11"       + "\r\n" +   // general header
-	"Content-type: text/html"  + "\r\n" +   // general header
-	"\r\n" +                                // blank line
-	"<h1>hi</h1>";                          // message body (11 bytes)
+  'HTTP/1.1 200 OK'          + '\r\n' +  // status line
+  'Content-length: 11'       + '\r\n' +  // general header
+  'Content-type: text/html'  + '\r\n' +  // general header
+                               '\r\n' +  // blank line
+  '<h1>hi</h1>';                         // message body (11 bytes)
 
 server.on('connection', (socket) => {
-	console.log('Something connected to me.');
-	socket.on('data', (data) => {
-		console.log('Received from client:\n' + data);
-		socket.end(response); // Send response and close connection.
-	});
+  console.log('Something connected to me.');
+  socket.on('data', (data) => {
+    console.log('Received from client:\n' + data);
+    socket.end(response); // Send response and close connection.
+  });
 });
 
 server.listen(8000, () => {
-	console.log('Open the following URL in browser:');
-	console.log('http://localhost:8000/');
+  console.log('Open the following URL in browser:');
+  console.log('http://localhost:8000/');
 });
 ~~~
 
