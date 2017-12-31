@@ -24,6 +24,6 @@ Do the following to install the pg module.
 
 ## Instructions
 
-Write a Node.js program to perform the same database operations that you accomplished in the [SQL assignment](SQL) with the script to create, populate and test a PostgreSQL database.
+Write a Node.js program to perform the same database operations that you accomplished in the [psql](SQL) assignment with the script to create, populate and test a PostgreSQL database.
 
 Test that the application is working correctly by visiting http://localhost:5000/ in a browser.
