@@ -132,6 +132,10 @@ To avoid SQL injection attacks, any apostrophes inside the string are escaped.
 You'll need to provide an implementation of _insertB_ and any other functions needed to 
 recreate the database operations you performed in the [[psql]] assignment.
 
+Although it doesn't have any effect on the effects of running this program,
+you should call the `done` function at the end in order to return the client
+connection back to the pool.
+
 ## Submission
 
 Place files in a folder named _pg_.
