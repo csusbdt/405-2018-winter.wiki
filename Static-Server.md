@@ -72,3 +72,4 @@ send an email to the TA and instructor with the following subject line.
 
 __405: static assignment__
 
+Include your name and the link to your repository in the email.
