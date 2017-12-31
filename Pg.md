@@ -142,6 +142,13 @@ Although it doesn't have any effect on the effects of running this program,
 you should call the `done` function at the end in order to return the client
 connection back to the pool.
 
+Also, to make your program terminate normally,
+you need to shutdown the connection pool as follows.
+
+~~~
+pool.end();
+~~~
+
 ## Submission
 
 Place files in a folder named _pg_.
