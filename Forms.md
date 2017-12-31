@@ -88,6 +88,13 @@ Flavors checked: vanilla strawberry
 
 See [HTML form examples](http://www.html.am/html-codes/forms/) for example of checkboxes.
 
+Also, to see how the data from the form arrives at the server,
+you can add the following logging command to your server code.
+
+~~~
+console.log(form);
+~~~
+
 __problem 2__
 
 Extend the Web application to include examples of the following elements:
