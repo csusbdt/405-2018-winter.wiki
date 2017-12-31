@@ -159,9 +159,26 @@ node client.js
 __problem__
 
 Create an alternative server based on the [http module](https://nodejs.org/api/http.html).
+For each request received, have the server send the following content.
+
+~~~
+const html = 
+  "<html>"                          +
+  "<head><title>405</title></head>"  +
+  "<body><h1>hi</h1></body>"        +
+  "</html>";
+~~~
+
+Also, specify a content type of _text/html_.
+
+~~~
+res.setHeader('Content-Type', 'text/html');
+~~~
+
+Place this server code in a file named _server2.js_.
+
 You may want to read [the Synopsis page](http://nodejs.org/api/synopsis.html)
 and [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/).
-Place this server code in a file named _server2.js_.
 
 ## Submission
 
