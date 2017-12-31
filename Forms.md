@@ -88,12 +88,8 @@ Flavors checked: vanilla strawberry
 
 __problem 2__
 
-For each form element you test, make sure that you display the user choices,
-similar to the above.
 
-For a brief overview, see [HTML form examples](http://www.html.am/html-codes/forms/).
-
-Extend the form to include examples of the following elements:
+Extend the Web application to include examples of the following elements:
 
 * text box
 * password
@@ -101,6 +97,8 @@ Extend the form to include examples of the following elements:
 * radio buttons
 * textarea
 
+For each form element you test, make sure that you display the user choices,
+similar to the checkbox problem.
 
 ## Submission
 
