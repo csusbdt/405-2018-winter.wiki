@@ -12,7 +12,7 @@ Read the following:
 
 Use the server you developed for the [[Static server]] assignment as a foundation for doing this assignment.
 
-Add a file to the public folder that contains the following form.
+Add _index.html_ to the public folder with the following contents.
 
 ~~~
 <form method="POST" action="/test">
