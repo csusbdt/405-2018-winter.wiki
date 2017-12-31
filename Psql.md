@@ -152,3 +152,4 @@ send an email to the TA and instructor with the following subject line.
 405: psql assignment
 ~~~
 
+Include your name and the link to your repository in the email.
