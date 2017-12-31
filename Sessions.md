@@ -66,7 +66,11 @@ function setSessionCookie(res, sessionId) {
 ~~~
 
 The above module exports a single function: `getSession`.
-To access this functionality, you need to add a require command to your main server code as follows.
+The getSessions function will always return a session object
+and will set the necessary set-cookie header in the response object
+when a new session is created.
+
+To access this functionality, you need to require the sessions module in your main server code as follows.
 
 ~~~
 const sessions = require('./sessions');
@@ -78,9 +82,7 @@ From this point, you can access session objects with the following.
 let session = sessions.getSession(req, res);
 ~~~
 
-The getSessions function will always return a session object
-and will set the necessary set-cookie header in the response object `res` 
-when a new session is created.
+
 
 ## Submission
 
