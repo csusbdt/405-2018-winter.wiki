@@ -124,3 +124,11 @@ Check for expired sessions each time you create a new session and
 use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions from the sessions object.
 
 Fully test your implementation to verify correctness.
+
+## Submission
+
+Send an email to the TA and instructor with the following subject line.
+
+__405: login assignment__
+
+Include your name and the link to your repository in the email.
