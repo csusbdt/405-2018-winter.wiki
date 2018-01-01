@@ -115,32 +115,12 @@ After making these changes, test that the app works as expected.
 
 __problem 1__
 
-The above code logs out users by setting the _loggedIn_ property of session objects to false.
-Your last job in this assignment is to modify the code so that logging out 
-is accomplished by destroying the current session.
-The process is more secure because it stops private data from leaking out of session objects 
-to unauthenticated requests.
-Your application should allow users to log in and log out any number of times without restarting the server.
-
-Keep in mind that session objects should get created for all users,
-whether they are logged in or not.  To detect whether a user is logged,
-simply check that the session object has the username property set.
-
-~~~
-if (session.hasOwnProperty('username')) {
-  // User is logged in.
-} else {
-  // User is not logged in.
-}
-~~~
-
-__problem 2__
-
-Add a property named `lastAccess` to session objects that records the last time the session object was accessed.
+Add a property named `lastAccess` to session objects to record the last time the session object was accessed.
 Use [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) to obtain the current moment in milliseconds.
 
-Use the lastAccess property to expire sessions that have not been accessed with 5000 milliseconds (5 seconds).
-Check for expired sessions each time you create a new session.
-Use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions from the `sessions` map.
+Use the lastAccess property to expire sessions that have not been accessed within
+the last 5 seconds (5000 milliseconds).
+Check for expired sessions each time you create a new session and
+use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions from the sessions object.
 
 Fully test your implementation to verify correctness.
