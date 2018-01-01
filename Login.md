@@ -29,7 +29,7 @@ Place the above login form into a file named _login.html_ in the public folder.
 
 __/login__
 
-When a user submits this form, the browser sends the username and password entered by the user
+When a user submits the login form, the browser sends the username and password entered by the user
 to the server at path _/login_.
 
 Add code to server.js to handle requests for /login.
