@@ -1,4 +1,4 @@
-Reference: [Node Debugger](https://nodejs.org/api/debugger.html)
+Reference: [Node.js Debugger](https://nodejs.org/api/debugger.html)
 
 To see how to debug, run the following:
 
