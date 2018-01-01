@@ -12,12 +12,12 @@ Copy the files and folders from the [[Sessions]] assignment to use as a starting
 In the public folder, create file _login.html_ with the following contents.
 
 ~~~
-<form action='/login' method='post'>
-  username: <input type='text' name='username' size='32' value='fred' />
+<form action="/login" method="post">
+  username: <input type="text" name="username" size="32" value="fred" />
   <br>
-  password: <input type='text' name='password' size='32' value='1234' />
+  password: <input type="text" name="password" size="32" value="1234" />
   <br>
-  <input type='submit' value='Login' />
+  <input type="submit" value="Login" />
 </form>
 ~~~
 
