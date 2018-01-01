@@ -86,6 +86,9 @@ if (req.path === '/') {
 
 If the request is for a file in the public folder, then just call `st.mount(req, res)`.
 
+Make sure that you allow requests for _/login.html_ and _/login_ without checking
+for the logged-in state because these are needed as part of the login process.
+
 __/logout__
 
 You need to provide a means for users to logout.
