@@ -26,6 +26,9 @@ do not use a third party module to set and get session cookies.
 
 You can optionally use the following session handling module.
 Place this in a file named _sessions.js_.
+You should read about [Node.js Modules](https://nodejs.org/api/modules.html) 
+to better understand this code
+and to prepare for writing your own modules in the future.
 
 ~~~
 exports.getSession = getSession;
@@ -70,7 +73,8 @@ The getSessions function will always return a session object
 and will set the necessary set-cookie header in the response object
 when a new session is created.
 
-To access this functionality, you need to require the sessions module in your main server code as follows.
+To access this functionality, you need to access the sessions module 
+in your main server code as follows.
 
 ~~~
 const sessions = require('./sessions');
