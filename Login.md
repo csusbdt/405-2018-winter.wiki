@@ -9,7 +9,8 @@ so that only logged in users can access index.html.
 Create a new folder named _login_ to hold the files and folders comprising this assignment.
 Copy the files and folders from the [[Sessions]] assignment to use as a starting point.
 
-In _index.html_, include the following contents somewhere in the page.
+In the HTML that you return for root path requests (requests for '/'),
+include the following contents form.
 
 ~~~
 <form method="POST" action="/logout">
@@ -18,6 +19,7 @@ In _index.html_, include the following contents somewhere in the page.
 ~~~
 
 The above HTML code will render to the user as a single button with the word _Logout_.
+
 
 TODO
 
