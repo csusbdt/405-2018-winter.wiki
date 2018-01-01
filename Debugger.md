@@ -6,8 +6,8 @@ To see how to debug, run the following:
 
 At the debugger prompt, use the following commands.
 
-    Ctrl-C  to exit rpl session and exit program
-    repl    start javascript command line interpreter
+    Ctrl-C     to exit rpl session and exit program
+    repl       start javascript command line interpreter
     next, n    execute next statement
     cont, c    continue until next breakpoint
     step, s    step in
