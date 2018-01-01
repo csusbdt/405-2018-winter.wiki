@@ -79,7 +79,7 @@ The following shows how you might service a request for the home page (located a
 
 ~~~
 if (req.path === '/') {
-  handleRootRequest(req, res);
+  handleHomePage(req, res);
   return;
 }
 ~~~
