@@ -68,7 +68,7 @@ To do this, simply check to see that the session object has a username property.
 If the session does not contain _username_ as a property, 
 then redirect to the login form.
 
-~~~~
+~~~
 if (!session.hasOwnProperty('username')) {
   redirectLoginPage(res);
 }
