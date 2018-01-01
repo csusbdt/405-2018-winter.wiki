@@ -89,7 +89,8 @@ If the request is for a file in the public folder, then just call `st.mount(req,
 __/logout__
 
 You need to provide a means for users to logout.
-Add the following HTML code to the application to render a logout button to the user.
+For this purpose, add the following HTML code 
+to the application to render a logout button to the user.
 
 ~~~
 <form method="POST" action="/logout">
