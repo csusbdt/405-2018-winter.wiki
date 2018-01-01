@@ -120,7 +120,7 @@ After the color handler sets the chosen color in the session,
 it redirects the browser back to the root location.
 
 To test that sessions are working as intended, you should select a color,
-observe he change and then reload the root page.
+observe the change and then reload the root page.
 If the session is working correctly, your color choice will continue to be used.
 
 ## Submission
