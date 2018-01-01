@@ -4,6 +4,10 @@ The purpose of this assignment is to learn one way to serve static content (file
 
 ## Instructions
 
+Create a folder in your repository named _static_ to store the files for this assignment.
+Inside the static folder create another folder named _public_ to hold the files that
+will be made available to browsers on the public Internet.
+
 Use npm to install the [st](https://github.com/isaacs/st) module.
 
 ~~~
