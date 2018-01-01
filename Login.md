@@ -86,16 +86,10 @@ if (req.path === '/') {
 
 If the request is for a file in the public folder, then just call `st.mount(req, res)`.
 
+__/logout__
 
-
-
-
-Notice that the form action is set to `"/login"`.
-You need to intercept requests for this path before checking to see if the user is logged in.
-This will all
-
-In the HTML that you return for root path requests (requests for '/'),
-include the following contents form.
+You need to provide a means for users to logout.
+Add the following HTML code to the application to render a logout button to the user.
 
 ~~~
 <form method="POST" action="/logout">
@@ -103,91 +97,18 @@ include the following contents form.
 </form>
 ~~~
 
-The above HTML code will render to the user as a single button with the word _Logout_.
-
-
-TODO
-
-
-Create file _main.js_ with the following contents.
+When you receive a request for _/logout_, you need to do two things.
+First, you delete the username property from the session object.
 
 ~~~
-const http        = require('http');
-const st          = require('st');
-const querystring = require('querystring');
-const sessions    = require('./sessions.js');
-
-const port = 8000;
-
-var mount = st({
-	path: 'public/',
-	index: 'index.html'
-});
-
-const server = http.createServer((req, res) => { 
-  let session = sessions.getSession(req, res);
-  if (req.url === '/logout') {
-    session.loggedIn = false;
-    sendLoginForm(res);
-  } else if (req.url === '/login') {
-    handleLogin(req, res, session);
-  } else if (!session.loggedIn) {
-    sendLoginForm(res);
-  } else {
-    mount(req, res);
-  }
-});
-
-server.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}/`);
-});
-
-function sendLoginForm(res) {
-  res.statusCode = 200;
-  res.setHeader('Content-Type', 'text/html');
-  res.end(
-    "<form action='./login' method='post'>"                           +
-    "  username: "                                                    +
-    "  <input type='text' name='username' size='32' value='fred' />"  +
-    "  <br> "                                                         +
-    "  password: "                                                    +
-    "  <input type='text' name='password' size='32' value='1234' />"  +
-    "  <br> "                                                         +
-    "  <input type='submit' value='Login' />"                         +
-    "</form>"
-  );
-}
-
-function handleLogin(req, res, session) {
-  let body = '';
-  req.on('data', (chunk) => {
-    body += chunk;
-  });
-  req.on('end', () => {
-    let form = querystring.parse(body);
-    res.statusCode = 200;
-    res.setHeader('Content-Type', 'text/plain');
-    if (form.username === 'fred' && form.password === '1234') {
-      session.loggedIn = true;
-      res.statusCode = 301;
-      res.setHeader('Location', 'index.html');
-      res.end();
-    } else {
-      session.loggedIn = false;
-      res.end();
-    }
-  });
-}
+delete session.username;
 ~~~
 
-Assemble the above pieces into a simple Web application
-that you start with Node as following.
+Second, you redirect the browser to the login page.
 
-~~~
-node main
-~~~
+---
 
-Test that the app works as expected.
+After making these changes, test that the app works as expected.
 
 __problem 1__
 
