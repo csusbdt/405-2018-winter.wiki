@@ -15,7 +15,6 @@ npm install st
 ~~~
 
 The following code shows one way to use the st module to serve requests for files. 
-Note that you need to put the files in a subfolder named _public_ or change the `path` to another folder name.
 
 ~~~
 const http = require('http');
@@ -37,11 +36,16 @@ server.listen(port, () => {
 });
 ~~~
 
-Place the above code in a server named _server.js_.
-
-__problem 1__
+Place the above code in a file named _server.js_.
 
 Add content to the public folder and go to http://localhost:8000/ to test that the server is working correctly.
+In particular, create index.html and see that this file is served for the following 2 different URLs.
+This is accomplished by including `index: 'index.html'` in the configuration object.
+
+~~~
+http://localhost:8000/
+http://localhost:8000/index.html
+~~~
 
 Include an `img` element in one of your pages that refers to an image file in the public folder.  Test that browsers load and render the Web page as expected.
 
