@@ -107,7 +107,9 @@ delete session.username;
 
 Second, you redirect the browser to the login page.
 
----
+~~~
+redirectLoginPage(res);
+~~~
 
 After making these changes, test that the app works as expected.
 
