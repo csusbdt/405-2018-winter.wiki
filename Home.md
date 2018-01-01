@@ -6,6 +6,7 @@
 * I will be developing this class over Winter break.
   Contact me if you want to get an early start on assignments.
   The course will be a variation on [CSE 405 from 2015](https://github.com/csusbdt/405-2015/wiki).
+* I will try using the Node [[Debugger]].
 
 ## Assignments
 
