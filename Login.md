@@ -64,38 +64,32 @@ __other requests__
 
 If the user is not requesting or submitting the login form,
 then before servicing the request, check to see if the user is logged in.
-If the user is not logged in, then redirect the browser to the login form.
+To do this, simply check to see that the session object has a username property.
+If the session does not contain _username_ as a property, 
+then redirect to the login form.
 
-~~~
-if (!loggedIn(req)) {
+~~~~
+if (!session.hasOwnProperty('username')) {
   redirectLoginPage(res);
 }
 ~~~
 
-Do this by checking to see if the session object is missing a property named _username_.
-If the session does not contain such a property, then it means they are not logged in
-so redirect the browser to the login form.
-
-~~~~
-if (!session.hasOwnProperty('username')) {
-  // Redirect to login.html.
-}
-~~~
-
-On the other hand, if the session contains a username property,
-then it means they have already authenticated,
-so allow their request to get processed.
+If the user is logged in, then allow the request to get processed.
+The following shows how you might service a request for the home page (located at /).
 
 ~~~
 if (req.path === '/') {
   handleRootRequest(req, res);
+  return;
 }
 ~~~
 
+If the request is for a file in the public folder, then just call `st.mount(req, res)`.
 
 
-not requesting the login
-Non-logged-in users will be redirected to this page.
+
+
+
 Notice that the form action is set to `"/login"`.
 You need to intercept requests for this path before checking to see if the user is logged in.
 This will all
