@@ -1,3 +1,5 @@
+Reference: [Node Debugger](https://nodejs.org/api/debugger.html)
+
 To see how to debug, run the following:
 
     node inspect server.js
