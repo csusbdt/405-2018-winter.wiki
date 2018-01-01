@@ -167,6 +167,16 @@ function selectAll(client, cb) {
 }
 ~~~
 
+__problem 2__
+
+Implement the following functions in your server code
+and call them to test that they work.
+
+~~~
+function updateRow(client, id, x, cb) // set x for given id
+function deleteRow(client, id, cb)    // delete row for given id
+~~~
+
 ## Submission
 
 Place files in a folder named _pg_.
