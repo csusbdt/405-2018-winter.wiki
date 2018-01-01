@@ -1,8 +1,6 @@
 To see how to debug, run the following:
 
-~~~
-node inspect server.js
-~~~
+    node inspect server.js
 
 At the debugger prompt, use the following commands.
 
@@ -13,6 +11,4 @@ At the debugger prompt, use the following commands.
 
 You need to set breakpoints in the code with the following.
 
-~~~
-debugger;
-~~~
+    debugger;
