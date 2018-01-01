@@ -9,7 +9,9 @@ so that only logged in users can access index.html.
 Create a new folder named _login_ to hold the files and folders comprising this assignment.
 Copy the files and folders from the [[Sessions]] assignment to use as a starting point.
 
-In the public folder, create file _login.html_ with the following contents.
+We will use session objects to record whether a user is logged in or not.
+For the purpose of this assignment, we will have one user with username _fred_ and password _1234_.
+To facilitate testing, we pre-populate the login form with these values as follows.
 
 ~~~
 <form action="/login" method="post">
@@ -21,7 +23,24 @@ In the public folder, create file _login.html_ with the following contents.
 </form>
 ~~~
 
+Place the above login form into a file named _login.html_ in the public folder.
+When a user submits this form, the browser sends the username and password entered by the user
+to the server at path _/login_.
+Add code to server.js to handle requests for /login.
+When such a request comes in, the server should verify that the username is _fred_ and
+the password _1234_.  If this is the case,
+then redirect the browser to the root path (/) as follows.
+
+~~~
+    res.statusCode = 301;
+    res.setHeader('Location', '/');
+    res.end();
+~~~
+
 Non-logged-in users will be redirected to this page.
+Notice that the form action is set to `"/login"`.
+You need to intercept requests for this path before checking to see if the user is logged in.
+This will all
 
 In the HTML that you return for root path requests (requests for '/'),
 include the following contents form.
