@@ -177,6 +177,8 @@ function updateRow(client, id, x, cb) // set x for given id
 function deleteRow(client, id, cb)    // delete row for given id
 ~~~
 
+Call _selectAll_ to verify changes to the test table.
+
 ## Submission
 
 Place files in a folder named _pg_.
