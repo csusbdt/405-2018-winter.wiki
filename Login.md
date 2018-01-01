@@ -26,17 +26,45 @@ To facilitate testing, we pre-populate the login form with these values as follo
 Place the above login form into a file named _login.html_ in the public folder.
 When a user submits this form, the browser sends the username and password entered by the user
 to the server at path _/login_.
+
 Add code to server.js to handle requests for /login.
 When such a request comes in, the server should verify that the username is _fred_ and
 the password _1234_.  If this is the case,
 then redirect the browser to the root path (/) as follows.
 
 ~~~
-    res.statusCode = 301;
-    res.setHeader('Location', '/');
-    res.end();
+res.statusCode = 301;
+res.setHeader('Location', '/');
+res.end();
 ~~~
 
+If the username or password is incorrect, then redirect the browser to the login page.
+
+If the user is not requesting or submitting the login form, then check to see if the user
+is logged in.
+Do this by checking to see if the session object includes a property named _username_.
+If the session does not contain such a property, then it means they are no logged in
+so redirect the browser to the login form.
+
+~~~~
+if (!session.hasOwnProperty('username')) {
+  // Redirect to login.html.
+}
+~~~
+
+On the other hand, if the session contains a username property,
+then it means they have already authenticated,
+so allow their request to get processed.
+
+~~~
+if (req.path === '/') {
+  handleRootRequest(req, res);
+}
+~~~
+
+
+
+not requesting the login
 Non-logged-in users will be redirected to this page.
 Notice that the form action is set to `"/login"`.
 You need to intercept requests for this path before checking to see if the user is logged in.
