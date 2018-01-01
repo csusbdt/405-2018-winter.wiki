@@ -18,49 +18,7 @@ In this folder, create _index.html_ that includes the following contents somewhe
 
 The above HTML code will render to the user as a single button with the word _Logout_.
 
-Create _sessions.js_ with the following contents.
-
-~~~
-exports.getSession = getSession;
-
-let sessions = {};
-
-function getSession(req, res) {
-  let sessionId = extractSessionId(req);
-  if (sessionId === null || !sessions[sessionId]) {
-    sessionId = createSessionId();
-    setSessionCookie(res, sessionId);
-    sessions[sessionId] = {
-      loggedIn: false
-    };
-  }
-  return sessions[sessionId];
-}
-
-function extractSessionId(req) {
-  if (!req.headers.cookie) return null;
-  let i = req.headers.cookie.indexOf('sessionId=') + 'sessionId='.length;
-  if (i == -1) return null;
-  let c = req.headers.cookie.substr(i);
-  let j = c.indexOf(';');
-  if (j == -1) return c; 
-  return '' + c.substr(0, i);
-}
-
-function createSessionId() {
-  sessionId = '' + Math.random();
-  return sessionId;
-}
-
-function setSessionCookie(res, sessionId) {
-  let cookie = 'sessionId=' + sessionId;
-  res.setHeader('Set-Cookie', [cookie]);
-}
-~~~
-
-The file sessions.js is designed to be a Node.js module that
-we _require_ in the main module.
-It's purpose is to provide session management.
+Copy the _sessions.js_ module from the sessions assignment.
 
 Create file _main.js_ with the following contents.
 
