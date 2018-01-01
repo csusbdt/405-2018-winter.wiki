@@ -13,9 +13,9 @@ So to understand sessions, you need to understand cookies.  Read [HTTP Cookies](
 
 ## Instructions
 
-Create a Web application that includes 2 radio buttons on each page
-that enable the user to select between 2 colors that are somehow used in
-the Web pages in your app (such as being the color of text on the page).
+Create a Web application that includes 2 radio buttons on a home page
+that enable the user to select between 2 colors that are used for text in
+the home page.
 
 The user's color choice should be maintained by the server so that
 when the user reloads the page, the selected color is used.
