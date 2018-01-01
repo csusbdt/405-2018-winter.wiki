@@ -13,6 +13,8 @@ We will use session objects to record whether a user is logged in or not.
 For the purpose of this assignment, we will have one user with username _fred_ and password _1234_.
 To facilitate testing, we pre-populate the login form with these values as follows.
 
+__login.html__
+
 ~~~
 <form action="/login" method="post">
   username: <input type="text" name="username" size="32" value="fred" />
@@ -24,26 +26,54 @@ To facilitate testing, we pre-populate the login form with these values as follo
 ~~~
 
 Place the above login form into a file named _login.html_ in the public folder.
+
+__/login__
+
 When a user submits this form, the browser sends the username and password entered by the user
 to the server at path _/login_.
 
 Add code to server.js to handle requests for /login.
-When such a request comes in, the server should verify that the username is _fred_ and
-the password _1234_.  If this is the case,
-then redirect the browser to the root path (/) as follows.
+This code should verify that the username is _fred_ and the password _1234_. 
+
+If the username or password is correct,
+then indicate the state of being logged in by placing the username in the session object
+and then redirect the user to the application's home page.
 
 ~~~
-res.statusCode = 301;
-res.setHeader('Location', '/');
-res.end();
+// User submitted correct username and password.
+session.username = form.username;
+redirectHomePage(res);
+~~~
+
+> __Key design concept:__ The user is logged in if and only if the session object contains the username.
+
+The following provides an implementation of _redirectHomePage_.
+
+~~~
+function redirectHomePage(res) {
+  res.statusCode = 301;
+  res.setHeader('Location', '/');
+  res.end();
+}
 ~~~
 
 If the username or password is incorrect, then redirect the browser to the login page.
+Write a function named _redirectLoginPage_ for this purpose.
 
-If the user is not requesting or submitting the login form, then check to see if the user
-is logged in.
-Do this by checking to see if the session object includes a property named _username_.
-If the session does not contain such a property, then it means they are no logged in
+__other requests__
+
+If the user is not requesting or submitting the login form,
+then before servicing the request, check to see if the user is logged in.
+If the user is not logged in, then redirect the browser to the login form.
+
+~~~
+if (!loggedIn(req)) {
+  redirectLoginPage(res);
+}
+~~~
+
+Do this by checking to see if the session object is missing a property named _username_.
+If the session does not contain such a property, then it means they are not logged in
 so redirect the browser to the login form.
 
 ~~~~
