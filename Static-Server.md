@@ -39,7 +39,7 @@ server.listen(port, () => {
 Place the above code in a file named _server.js_.
 
 Add content to the public folder and go to http://localhost:8000/ to test that the server is working correctly.
-In particular, create index.html and see that this file is served for the following 2 different URLs.
+In particular, create _index.html_ and see that this file is served for the following 2 different URLs.
 This is accomplished by including `index: 'index.html'` in the configuration object.
 
 ~~~
@@ -47,9 +47,13 @@ http://localhost:8000/
 http://localhost:8000/index.html
 ~~~
 
-Include an `img` element in one of your pages that refers to an image file in the public folder.  Test that browsers load and render the Web page as expected.
+__problem 1__
+
+Include an _img_ element in one of your pages that refers to an image file in the public folder.
 
 Use an external style sheet to style the web pages.
+
+Test that browsers load and render the Web page as expected.
 
 __problem 2__
 
@@ -69,8 +73,6 @@ if (req.url === '/hi') {
   // ...
 }
 ~~~
-
-Place your revised server code in a file named _server2.js__.
 
 ## Submission
 
