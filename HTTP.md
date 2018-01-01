@@ -69,6 +69,8 @@ server.on('connection', (socket) => {
 
 ## Instructions
 
+Create a folder in your repository named _html_ to store the files for this assignment.
+
 Use Node.js to create a TCP client named _client.js_ that connects to the TCP server given above,
 sends the following HTTP request message for the server's root resource ('/')
 and prints the response message from the server.
