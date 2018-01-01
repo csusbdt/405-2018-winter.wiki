@@ -1,14 +1,15 @@
 ## Overview
 
 The purpose of this assignment is to learn how to implement user login.
+For this, you will extend the the code you developed for the [[Sessions]] assignment
+so that only logged in users can access index.html.
 
 ## Instructions
 
 Create a new folder named _login_ to hold the files and folders comprising this assignment.
-Subsequent instructions assume you are working inside this folder.
+Copy the files and folders from the [[Sessions]] assignment to use as a starting point.
 
-Create a folder named _public_ to hold the application's static files.
-In this folder, create _index.html_ that includes the following contents somewhere in the page.
+In _index.html_, include the following contents somewhere in the page.
 
 ~~~
 <form method="POST" action="/logout">
@@ -18,7 +19,8 @@ In this folder, create _index.html_ that includes the following contents somewhe
 
 The above HTML code will render to the user as a single button with the word _Logout_.
 
-Copy the _sessions.js_ module from the sessions assignment.
+TODO
+
 
 Create file _main.js_ with the following contents.
 
