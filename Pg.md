@@ -149,6 +149,24 @@ you need to shutdown the connection pool as follows.
 pool.end();
 ~~~
 
+__problem 1__
+
+Add the function _selectAll_ given below to your program (server.js)
+and call it after inserting rows to display the results of an SQL select command to 
+display the contents of the test table.
+
+~~~
+function selectAll(client, cb) {
+  client.query("select * from test order by id", (err, result) => {
+    if (err) throw err;
+    result.rows.map((row, i) => {
+      console.log('  ' + i + " " + row.id + ' ' + row.x);
+    });
+    cb();
+  });
+}
+~~~
+
 ## Submission
 
 Place files in a folder named _pg_.
