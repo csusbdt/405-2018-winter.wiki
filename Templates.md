@@ -2,12 +2,13 @@
 
 Typically Web applications that deliver dynamic content in Web pages use templates, 
 which are incomplete HTML documents that contain placeholders for data to be inserted.
-In this assignment, you will extend the functionality of the login app 
+In this assignment, you will extend the functionality of the login assignment app 
 with the use of HTML templates.
 
 ## Instructions
 
-Extend the login app so that the logged in user sees the number of times he successfully logged in
+Extend the app you developed for the login assignment 
+so that the logged in user sees the number of times he successfully logged in
 and unsuccessfully attempted to log in.
 
 Construct an HTML template that includes placeholder information to insert the number of 
