@@ -21,14 +21,26 @@ to the users when they load the page.
 Create a new folder named _templates_ to hold the files and folders comprising this assignment.
 Copy the files and folders from the [[Login]] assignment to use as a starting point.
 
+Create a folder named _views_ to store the two template files that we will create.
+
+We will use the readFileSync function of the 
+[Node.js File System module](https://nodejs.org/api/fs.html).
+For this reason, we need to _require_ the module as follows.
+
+~~~
+const fs = require('fs');
+~~
+
+The following code shows how to load the contents of the 2 template
+files as strings.
+
+~~~
+const homeTemplate = fs.readFileSync('views/home.html', 'utf8');
+const colorTemplate = fs.readFileSync('views/color.html', 'utf8');
+~~~
 
 
-Extend the app you developed for the login assignment 
-so that the logged in user sees the number of times he successfully logged in
-and unsuccessfully attempted to log in.
 
-Construct an HTML template that includes placeholder information to insert the number of 
-successful and unsuccessful login attempts.
 
 Here is the main.js file for my solution.
 
