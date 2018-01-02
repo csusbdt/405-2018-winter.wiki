@@ -91,7 +91,7 @@ If the request is for a file in the public folder, then just call `st.mount(req,
 > Make sure that you allow requests for _/login.html_ and _/login_ without checking
 > for the logged-in state because these are needed as part of the login process.
 > Also make sure that you call _getSession_ early in your request handling logic 
-> to make sure that a session object gets created.
+> to make sure that a session object gets created, which is a side effect of getSession.
 
 __/logout__
 
