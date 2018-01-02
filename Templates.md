@@ -29,7 +29,7 @@ For this reason, we need to _require_ the module as follows.
 
 ~~~
 const fs = require('fs');
-~~
+~~~
 
 The following code shows how to load the contents of the 2 template
 files as strings.
@@ -40,7 +40,9 @@ const colorTemplate = fs.readFileSync('views/color.html', 'utf8');
 ~~~
 
 
+---
 
+CONTINUE FROM HERE
 
 Here is the main.js file for my solution.
 
