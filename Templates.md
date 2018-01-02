@@ -18,6 +18,11 @@ to the users when they load the page.
 
 ## Instructions
 
+Create a new folder named _templates_ to hold the files and folders comprising this assignment.
+Copy the files and folders from the [[Login]] assignment to use as a starting point.
+
+
+
 Extend the app you developed for the login assignment 
 so that the logged in user sees the number of times he successfully logged in
 and unsuccessfully attempted to log in.
@@ -133,3 +138,13 @@ Include a placeholder in the login form template to include
 messages to the user.
 When the user supplies an incorrect username and password pair,
 include the message _Bad username or password_ with the login form.
+
+Fully test your implementation to verify correctness.
+
+## Submission
+
+Send an email to the TA and instructor with the following subject line.
+
+__405: templates assignment__
+
+Include your name and the link to your repository in the email.
