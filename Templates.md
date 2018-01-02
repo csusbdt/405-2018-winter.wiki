@@ -2,8 +2,19 @@
 
 Typically Web applications that deliver dynamic content in Web pages use templates, 
 which are incomplete HTML documents that contain placeholders for data to be inserted.
-In this assignment, you will extend the functionality of the login assignment app 
-with the use of HTML templates.
+
+The server you developed for the login assignment uses a template 
+to generate the application home page,
+the page that shows the user's color preference.
+It's a template because the color choice is inserted into the HTML doc
+for each request based on the color choice stored in the session objects.
+
+The HTML code for the home page of the login app is embedded in the server source code.
+However, HTML templates are normally stored in the file system and loaded when the
+server starts or as needed to satisfy incoming requests.
+In this assignment, you will move the home page template code into the file system
+and convert color.html to a template so that the current color choice can be shown
+to the users when they load the page.
 
 ## Instructions
 
