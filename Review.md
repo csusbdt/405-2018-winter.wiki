@@ -32,6 +32,8 @@ single language in both Web servers and Web browsers.
 
 The [Modern Javascript Tutorial](https://javascript.info/) is one possible resource you
 can use to better understand Javascript.
+You should also probably become familiar with the 
+[MDN Javascript documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript).
 
 Developing mastery of Javascript is essential for this course.
 You may want to spend additional time to study Javascript.
