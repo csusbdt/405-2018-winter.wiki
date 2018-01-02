@@ -45,7 +45,8 @@ session.username = form.username;
 redirectHomePage(res);
 ~~~
 
-> __Key design concept:__ The user is logged in if and only if the session object contains the username.
+> __Key design concept:__
+> The user is logged in if and only if the session object contains the username.
 
 The following provides an implementation of _redirectHomePage_.
 
@@ -86,8 +87,11 @@ if (req.path === '/') {
 
 If the request is for a file in the public folder, then just call `st.mount(req, res)`.
 
-Make sure that you allow requests for _/login.html_ and _/login_ without checking
-for the logged-in state because these are needed as part of the login process.
+> __Important:__
+> Make sure that you allow requests for _/login.html_ and _/login_ without checking
+> for the logged-in state because these are needed as part of the login process.
+> Also make sure that you call _getSession_ early in your request handling logic 
+> to make sure that a session object gets created.
 
 __/logout__
 
