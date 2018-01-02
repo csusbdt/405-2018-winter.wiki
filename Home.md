@@ -20,7 +20,7 @@
 | pg            | [[Pg]]                                                    | 10     | 4 days   |
 | forms         | [[Forms]]                                                 | 10     | 4 days   |
 | sessions      | [[Sessions]]                                              | 10     | 5 days   |
-| login         | [[Login]]                                                 | 10     | |
+| login         | [[Login]]                                                 | 10     | 6 days   |
 | templates     | [[Templates]]                                             | 10     | |
 | database      | [[Database]]                                              | 10     | |
 | express       | [[Express]] rewrite the app to use the express framework  | 10     | |
