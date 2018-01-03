@@ -65,6 +65,12 @@ Use the [[Pg]] assignment as a starting point to see how to do this.
 The following is my implementation of _getUser_.
 
 ~~~
+/*
+The _getUser_ function takes a username, password and a callback.
+If the function can not find a user with the given username and 
+password, then it returns null, otherwise it returns an object 
+containing the user data.
+*/
 function getUser(username, password, cb) {
   pool.connect((err, client, done) => {
     if (err) throw err;
