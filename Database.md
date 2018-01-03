@@ -4,29 +4,64 @@ The purpose of this assignment is to learn how to store application data in a da
 
 ## Instructions
 
-Create a new folder named _database_ to hold the files and folders comprising this assignment.
-Copy the files and folders from the [[Template]] assignment to use as a starting point.
+Create a new folder named _db_ to hold the files and folders comprising this assignment.
+Copy the files and folders from the [[Templates]] assignment to use as a starting point.
 
 Modify the app so that it stores 
 user credentials and color choice in a PostgreSQL database
 but do not store sessions in the database.
 Therefore, color choices will persist between restarts of the server but
 session ids will be lost.
+First, create the database with the name __db__.
 
-Refer to the [[Pg]] assignment to connect to a PostgreSQL database.
+~~~
+createdb db
+~~~
 
-Do not put database access code directly in main.js.
-Instead, create a Node.js module file named _db.js_ and export the functions you need.
-The db module is similar to the sessions module
-so use the sessions module as an example.
+For the next step, create a program in file named _createdb.js_ 
+to create a database table and insert sample data.
+Refer to the [[Pg]] assignment for details on how to do this.
+You should create a table named __users__ with the following structure.
+
+~~~
+create table users (
+  username varchar(255) primary key,
+  password varchar(255) not null,
+  color char(6)
+);
+~~~
+
+__db.js__
+
+Do not put database access code directly in server.js.
+Instead, create a Node.js module file named _db.js_ and export the functions you need in server.js.
+If you don't know what a Node.js module is, then read [Node.js Modules](https://nodejs.org/api/modules.html).
+
 Here are the functions I recommend that you export from the db module.
-
-CONTINUE FROM HERE
 
 ~~~
 getUser(username, password, cb)
-saveButtonClick(username, cb)
+getUserColor(username, cb)
+setUserColor(username, color, cb)
 ~~~
+
+The _getUser_ function takes a username, password and a callback.
+If the function can not find a user with the given username and password,
+then it returns null, otherwise it returns an object containing the user data.
+
+The _getUserColor_ function takes a username and a callback.
+If the function can not find the given user,
+then is passes `null` to the callback.
+If the function finds the given user, it passes the color string to the callback.
+
+The _setUserColor_ function takes a username, a color string and a callback.
+If the function can not find the given user, it does not modify the database in any way
+and simply calls the callback with no arguments.
+If the function finds the given user, it changes the color field to the color value
+passed into the function and also calls the callback with no arguments.
+
+CONTINUE FROM HERE
+
 
 I also recommend that you keep track of button clicks in the session object.
 This will serve as a cache for the actual number of button clicks stored in the database.
