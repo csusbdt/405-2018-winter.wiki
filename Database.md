@@ -60,6 +60,9 @@ and simply calls the callback with no arguments.
 If the function finds the given user, it changes the color field to the color value
 passed into the function and also calls the callback with no arguments.
 
+You need to implement the three functions described above.
+Use the [[Pg]] assignment as a starting point to see how to do this.
+
 CONTINUE FROM HERE
 
 
