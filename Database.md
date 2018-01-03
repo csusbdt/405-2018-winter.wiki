@@ -123,7 +123,7 @@ __problem__
 
 Provide a means for the user to store a paragraph of information in the database,
 which is displayed to the user on the home page and allows the user to modify the text.
-You'll need to use the html textarea element for this.
+You'll need to use the [html textarea element](http://www.html.am/html-codes/forms/html-textarea-code.cfm) for this.
 
 ## Submission
 
