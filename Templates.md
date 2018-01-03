@@ -39,6 +39,70 @@ const homeTemplate = fs.readFileSync('views/home.html', 'utf8');
 const colorTemplate = fs.readFileSync('views/color.html', 'utf8');
 ~~~
 
+The following shows one possibility for _home.html_.
+
+~~~
+<p style="color: ##color#">Hello</p>
+
+<p>
+  <a href="color.html">Pick color</a>
+</p>
+
+<form action="/logout" method="post">
+  <input type="submit" value="Logout" />
+</form>
+~~~
+
+In this template the string `#color#` is a placeholder for a hexadecimal color value.
+When this file is requested, you can accomplish this replacement as follows.
+
+~~~
+const html = homeTemplate.replace('#color#', session.color);
+~~~
+
+The following shows a possible _color.html_.
+
+~~~
+<form method="POST" action="/color">
+  <input type="radio" name="color" value="FF0000" #red#  > Red   <br>
+  <input type="radio" name="color" value="00FF00" #green#> Green <br>
+  <input type="radio" name="color" value="0000FF" #blue# > Blue  <br>
+  <br>
+  <input type="submit" value="Submit" />
+</form>
+~~~
+
+When session.color is _FF0000_ we should replace `#red#` with `checked` and replace
+`#green#` and `#blue#` with an empty string `       `.
+When the browser loads this page, it will show the red button as selected.
+Similar logic should be used when session.color is _00FF00_ and _0000FF_.
+The following code shows one way to accomplish this.
+
+~~~
+  var html;
+  switch (session.color) {
+    case 'FF0000':
+      html = colorTemplate.replace('#red#'   , 'checked');
+      html = html         .replace('#green#' , '       ');
+      html = html         .replace('#blue#'  , '       ');
+      break;
+    case '00FF00':
+      html = colorTemplate.replace('#red#'   , '       ');
+      html = html         .replace('#green#' , 'checked');
+      html = html         .replace('#blue#'  , '       ');
+      break;
+    case '0000FF':
+      html = colorTemplate.replace('#red#'   , '       ');
+      html = html         .replace('#green#' , '       ');
+      html = html         .replace('#blue#'  , 'checked');
+      break;
+    default:
+      html = colorTemplate.replace('#red#'   , '       ');
+      html = html         .replace('#green#' , '       ');
+      html = html         .replace('#blue#'  , '       ');
+      break;
+  }
+~~~
 
 ---
 
