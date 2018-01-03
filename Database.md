@@ -4,9 +4,13 @@ The purpose of this assignment is to learn how to store application data in a da
 
 ## Instructions
 
-Modify the template app so that it stores user credentials and button click counts in a PostgreSQL database
+Create a new folder named _database_ to hold the files and folders comprising this assignment.
+Copy the files and folders from the [[Template]] assignment to use as a starting point.
+
+Modify the app so that it stores 
+user credentials and color choice in a PostgreSQL database
 but do not store sessions in the database.
-Therefore, button click counts will persist between restarts of the server but
+Therefore, color choices will persist between restarts of the server but
 session ids will be lost.
 
 Refer to the [[Pg]] assignment to connect to a PostgreSQL database.
@@ -16,6 +20,8 @@ Instead, create a Node.js module file named _db.js_ and export the functions you
 The db module is similar to the sessions module
 so use the sessions module as an example.
 Here are the functions I recommend that you export from the db module.
+
+CONTINUE FROM HERE
 
 ~~~
 getUser(username, password, cb)
