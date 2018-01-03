@@ -95,60 +95,32 @@ function getUser(username, password, cb) {
 }
 ~~~
 
+__design decision__
 
+There are 2 possible ways to manage the color information for logged in users.
+The first way is to store the color choice in the session object when the user logs in
+and then for all subsequent requests get the color value from the session.
+The second way is to retrieve the color choice from the database for each request.
+The first way results in fewer interactions with the database, which is good because
+database interactions consume resources.
+However, getting the color from the session will result in a previous color choice being shown
+when the user changes the color in a second browser instance.
 
-CONTINUE FROM HERE
+To understand this issue better, imagine having the Amazon website open in your laptop and
+your cell phone.  You add an item to the shopping cart in your phone and then try to
+do the purchase on your laptop.  If the shopping cart is maintained in the session, then
+the cart on the laptop will not contain the item added on the phone.
+On the other hand, if the shopping cart is maintained in the database, then the contents of
+the shopping carts will be the same between the laptop and the phone.
 
+> __Principle:__ Maintaining information in session objects results in an app that is less
+> synchronized between devices.
 
-I also recommend that you keep track of button clicks in the session object.
-This will serve as a cache for the actual number of button clicks stored in the database.
-As a result, there are two times that you access the database for button clicks:
-when processing login form submission and when processing a button click event.
-
-When you receive a login form submission, you should get a user object from the db module
-for the submitted username and password.  This is done by calling `db.getUser(username, password, cb)`,
-where username and password are the username and password strings submitted by the user and `cb`
-is a callback function that db.getUser calls to pass a `user` object to the calling code.
-The function db.getUser passes null to the callback if the username/password pair is not valid,
-either because the username is not known or because the password does not match the password in the database.
-Here is how this would look:
-
-~~~
-db.getUser(username, password, (user) => {
-  if (user === null) {
-    // Return login page with a message saying 'bad username or password'.
-  } else {
-    session.username     = user.username;
-    session.buttonClicks = user.buttonClicks;
-  }
-});
-~~~
-
-The other time you interact with the database is when the user clicks the button.
-In this case, increment the buttonClicks field in the database with the following SQL.
-
-~~~
-"update users set buttonClicks = buttonClicks + 1 where username = $1::text"
-~~~
-
-You also need to update the buttonClicks property of the session object.
-To allow for the user to click the button from multiple browser tabs or multiple devices,
-update the buttonClicks in the session with the value returned by the db.saveButtonClick.
-
-~~~
-db.saveButtonClick(username, (buttonClicks) => {
-    session.buttonClicks = buttonClicks;
-});
-~~~
-
-In addition to the update command above, you'll also need to 
-run a select command to get the current number of button clicks.
-
-~~~
-"select buttonClicks from users where username = $1::text"
-~~~
+For the purpose of this assignment, retrieve the color choice from the database for each
+request that needs it.
 
 __problem__
 
 Provide a means for the user to store a paragraph of information in the database,
 which is displayed to the user on the home page and allows the user to modify the text.
+
