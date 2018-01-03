@@ -62,6 +62,34 @@ passed into the function and also calls the callback with no arguments.
 
 You need to implement the three functions described above.
 Use the [[Pg]] assignment as a starting point to see how to do this.
+The following is my implementation of _getUser_.
+
+~~~
+function getUser(username, password, cb) {
+  pool.connect((err, client, done) => {
+    if (err) throw err;
+    const q = "select color from users " +
+              "where username=$1::text and password=$2::text";
+    const params = [username, password];
+    client.query(q, params, (err, result) => {
+      done();
+      if (err) {
+        console.log(err.stack);
+        cb(null);
+      } else if (result.rows.length === 0) {
+        cb(null);
+      } else {
+        let row = result.rows[0];
+        cb({
+          color: row['color']
+        });
+      }
+    });
+  });
+}
+~~~
+
+
 
 CONTINUE FROM HERE
 
