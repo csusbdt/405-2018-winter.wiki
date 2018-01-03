@@ -123,4 +123,12 @@ __problem__
 
 Provide a means for the user to store a paragraph of information in the database,
 which is displayed to the user on the home page and allows the user to modify the text.
+You'll need to use the html textarea element for this.
 
+## Submission
+
+Send an email to the TA and instructor with the following subject line.
+
+__405: db assignment__
+
+Include your name and the link to your repository in the email.
