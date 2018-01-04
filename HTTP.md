@@ -117,7 +117,7 @@ const net = require('net');
 
 You will need to read the Node.js documentation to solve this problem.
 In particular, you will need to read about the [net module](https://nodejs.org/dist/latest-v9.x/docs/api/net.html).
-One what to do this is by calling `net.createConnection(),` which returns a socket object.
+One way to do this is by calling `net.createConnection(),` which returns a socket object.
 Here is what this would look like to connect to your server listening to port 8000 on the localhost.
 (In the context of a running program, the term _localhost_ refers to the computer the program is running on.)
 
