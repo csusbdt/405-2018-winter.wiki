@@ -1,6 +1,20 @@
 ## Overview
 
-The purpose of this assignment is to learn an alternative method of retrieving data from the server named _Ajax_.
+The purpose of this assignment is to learn an alternative method of retrieving data from the server.
+This method is referred to as _Ajax_.
+It involves using the XMLHttpRequest object that browsers provide in their Javascript execution environments.
+This object is used to send and receive HTTP messages with a Web application server.
+When a Web page receives data this way, it usually results in a visual change in the browser window.
+Maybe an item is added to a list, a message appears in a box, or any number of changes will result from
+receipt of new information from the server.
+These changes are accomplished by the Javascript that receives the new data through the XMLHttpRequest object.
+It does this by manipulating the HTML elements that specify of the Web page.
+It can do things like add a new _div_ element that contains text or change the value assigned to a
+CSS property.
+The running Javascript code modifies the Web page through an API referred to as the Document Object Model (DOM).
+
+In this assignment we will format POST and JSON.
+It does this with 
 
 ## Reading
 
@@ -91,3 +105,11 @@ function ajax(url, reqObj, handler) {
 ~~~
 
 Reorganize the application so that button click events are handled using the ajax function.
+
+## Submission
+
+Send an email to the TA and instructor with the following subject line.
+
+__405: ajax assignment__
+
+Include your name and the link to your repository in the email.
