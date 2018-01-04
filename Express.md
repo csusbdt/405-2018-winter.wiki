@@ -105,7 +105,8 @@ The following implementation of engine.js works with our existing templates.
 ~~~
 const fs = require('fs');
 
-module.exports = function(filePath, params, cb) {
+module.exports = function(filePath, options, cb) {
+  let params = options.params;
   fs.readFile(filePath, function(err, content) {
     if (err) return cb(err);
     let html = content.toString();
@@ -176,7 +177,8 @@ Tell express how to press requests for the root path.
 
 ~~~
 app.get('/', function(req, res) {
-  res.render('home.html', { color: req.session.color });
+  let params =  { color: req.session.color };
+  res.render('home.html', { params: params });
 });
 ~~~
 
