@@ -177,8 +177,11 @@ Tell express how to press requests for the root path.
 
 ~~~
 app.get('/', function(req, res) {
-  let params =  { color: req.session.color };
-  res.render('home.html', { params: params });
+  let username = req.session.username;
+  db.getUserColor(username, (color) => {
+    const params =  { color: color };
+    res.render('home.html', { params: params });
+  });
 });
 ~~~
 
