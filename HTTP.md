@@ -69,6 +69,15 @@ server.on('connection', (socket) => {
 
 ## Instructions
 
+In the http folder, create a file named _server.js_ with the code given above.
+Run this program as follows.
+
+~~~
+node server.js
+~~~
+
+Go to [http://localhost:8000/](http://localhost:8000/) to test the server.
+
 Create a folder in your repository named _html_ to store the files for this assignment.
 
 Use Node.js to create a TCP client named __client.js__ that connects to the TCP server given above,
