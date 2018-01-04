@@ -93,11 +93,33 @@ router.use(function(req, res, next) {
 });
 ~~~
 
-In _server.js_ you'll need to _require_ the auth module as well as the express module.
+I put the template engine's implementation in its own module named _engine.js_.
+The following implementation works with our existing templates.
 
 ~~~
-const auth    = require('./auth');
+const fs = require('fs');
+
+module.exports = function(filePath, params, cb) {
+  fs.readFile(filePath, function(err, content) {
+    if (err) return cb(err);
+    let html = content.toString();
+    const keys = Object.keys(params);
+    for (let i = 0; i < keys.length; ++i) {
+      let key = keys[i];
+      let value = params[key];
+      html = html.replace('#' + key + '#', value);
+    }
+    return cb(null, html);
+  });
+};
+~~~
+
+In _server.js_ you'll need to _require_ the express module, auth module, and template engine module.
+
+~~~
 const express = require('express');
+const auth    = require('./auth');
+const express = require('./engine');
 ~~~
 
 Create an instance of the Express app object.
