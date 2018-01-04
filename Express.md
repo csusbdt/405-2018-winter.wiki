@@ -100,7 +100,7 @@ Notice that the auth module handles login and logout.
 For this reason, we do not need these handlers in server.js.
 
 I put the template engine's implementation in its own module named _engine.js_.
-The following implementation works with our existing templates.
+The following implementation of engine.js works with our existing templates.
 
 ~~~
 const fs = require('fs');
@@ -125,7 +125,7 @@ In _server.js_ you'll need to _require_ the express module, auth module, and tem
 ~~~
 const express = require('express');
 const auth    = require('./auth');
-const express = require('./engine');
+const engine  = require('./engine');
 ~~~
 
 Create an instance of the Express app object.
