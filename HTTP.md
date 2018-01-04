@@ -80,6 +80,14 @@ Go to [http://localhost:8000/](http://localhost:8000/) to test the server.
 
 Create a folder in your repository named _html_ to store the files for this assignment.
 
+Examine the HTTP request headers received by your browser.
+See one of the following based on the browser you use.
+
+* [How to view HTTP headers in Google Chrome?](https://www.mkyong.com/computer-tips/how-to-view-http-headers-in-google-chrome/) 
+* [In Firefox, how do I see HTTP request headers? (where in web console?)
+](https://stackoverflow.com/questions/33974595/in-firefox-how-do-i-see-http-request-headers-where-in-web-console)
+* [How to inspect HTTP requests in Safari 8 or later](https://stackoverflow.com/questions/26054732/how-to-inspect-http-requests-in-safari-8-or-later)
+
 Use Node.js to create a TCP client named __client.js__ that connects to the TCP server given above,
 sends the following HTTP request message for the server's root resource ('/')
 and prints the response message from the server.
