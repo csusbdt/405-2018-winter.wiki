@@ -1,38 +1,31 @@
 <dl class="dl-horizontal">
   <dt>Course</dt>          <dd>CSE 405 Server Programming</dd>
   <dt>School</dt>          <dd>CSUSB</dd>
-  <dt>Quarter</dt>         <dd>Winter 2017</dd>
+  <dt>Quarter</dt>         <dd>Winter 2018</dd>
   <dt>Prerequisites</dt>   <dd>CSE 322 or or knowledge of Web programming</dd>
   <dt>Class meetings</dt>  <dd>100% online: no on-campus meetings</dd>
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Dr. David Turner, dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon 1:00 - 4:00, Thurs 3:00 - 4:00, JB 307b</dd>
   <dt>Teaching Assistant</dt> <dd>Amit Lawanghare, amitl@coyote.csusb.edu</dd>
-  <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2017/wiki">http://github.com/csusbdt/405-2017/wiki</a><dd>
+  <dt>Course website</dt>  <dd><a href="https://github.com/csusbdt/405-2018-winter/wiki">https://github.com/csusbdt/405-2018-winter/wiki</a><dd>
 </dl>
 
 ## Course Format
 
-This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which are maintained on [the course website](http://github.com/csusbdt/405-2017/wiki).
+This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which are maintained on [the course website](http://github.com/csusbdt/405-2018/wiki).
 
-You will maintain your work in a Cloud9 workspace, which you should share with the lab instructor through his Cloud9 id __thakshak__.  Make sure to grant the lab instructor read-write access to your workspace. He will evaluate your work by reading and running your source code.
+You will maintain your work in a private remote Git repository.  Make sure to grant the instructor and teaching assistant read access to your repository. We will evaluate your work by reading and running your source code.
 
 ## System Requirements
 
-You can do all required work in this course through a Web browser.  There is nothing to download and install. You can do these assignments from any computer with an Internet connection.  If you need a computer, you can work on the computers in the lab rooms JB 358, JB 359 and JB 360. The open times for accessing these labs are available from the CSE website or by contacting the CSE main office.
+You can do all required work in this course with free software. If you need a computer, you can work on the computers in the lab rooms JB 358, JB 359 and JB 360. The open times for accessing these labs are available from the CSE website or by contacting the CSE main office.
 
 ## Course Goals
 
-The goal of this course is to increase your understanding of server programming. Certain topics covered in this course are common to all server programming problems, such as communication protocols, authentication, security, database access, and logging. Other topics are specific to the development environments of individual projects, such as PHP and MySQL. Therefore, the course encourages the acquisition of knowledge that is common to all server programming problems while developing specialized skills.
+The goal of this course is to increase your understanding of server programming. Certain topics covered in this course are common to all server programming problems, such as communication protocols, authentication, security, database access, and logging. Other topics are specific to the development environments of individual projects, such as Node.js and PostgreSQL. Therefore, the course encourages the acquisition of knowledge that is common to all server programming problems while developing specialized skills.
 
 The techniques that you learn in this course for building Web applications can be applied to solve a larger set of programming problems that rely on the HTTP protocol, including native desktop and mobile applications that store application state in the cloud and interact with other users and systems.
-
-## Learning Objectives
-
-* Learn to use ajax and DOM manipulation to create single-page Web apps.
-* Learn to develop server-side logic in PHP.
-* Learn to use a relational database for server-side persistence.
-* Learn how to use client-side libraries to improve application usability.
 
 ## Labs/Assignments
 
@@ -47,7 +40,7 @@ Source code taken from outside sources needs to be commented to show from where 
 Not all source code taken from outside sources -- even when described as such -- will be accepted
 as fulfilling the requirements of an assignment because it may defeat the purpose of the assignment,
 which is to develop programming skills.  If in doubt, check with the instructor
-whether using an particular outside piece of code is acceptable for the assignment. 
+whether using a particular outside piece of code is acceptable for the assignment. 
 
 Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans.  Program readability is important because real ­world programs are read over and over again in the process of fixing bugs and adding new functionality.  Program readability will be evaluated according to the following set of criteria.
 
@@ -73,20 +66,18 @@ Keep in mind that tabs display differently in different viewing and editing tool
 
 ## How to submit work
 
-In general, each assignment in the course will correspond to a folder in your Cloud9 workspace.
-You submit work by sending me an email to let me know you are submitting the assignment.
-After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
-score you receive, but I will not accept additional work in order to improve your score on the assignment.
-
-## Late Assignment policy
-
-All late assignments (with the exception of the first assignment) will receive a 7 percent deduction from the final score for each day that is it late. 
+In general, each assignment in the course will correspond to a folder in your remote Git repository.
+You submit work by sending the teaching assistant and instructor an email to let us know you are submitting the assignment.
+After you submit work on an assignment for evaluation, we are willing to discuss with you the reasons for the
+score you receive, but we will not accept additional work in order to improve your score on the assignment.
 
 ## Plagiarism
 
 You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, than include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
 
 ## Grading
+
+
 
 Your score will be computed by dividing the total of all points earned by the total possible points. The following scale will be used to assign a letter grade. 
 
