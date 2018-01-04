@@ -58,7 +58,8 @@ const db          = require('./db.js');
 const urlencodedParser = express.urlencoded({ extended: false });
 
 let router = express.Router();
-exports.router = router;
+
+module.exports = router;
 
 router.use(function(req, res, next) {
   req.session = sessions.getSession(req, res);
