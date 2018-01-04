@@ -25,4 +25,4 @@
 | db            | [[Db]]                                                    | 10     | 5 days   |
 | express       | [[Express]]                                               | 10     | 5 days   |
 | ajax          | [[Ajax]]                                                  | 10     | |
-| app           | [[App]]                                                   | 10     | |
+| app           | [[App]]                                                   | 10     | 6 days   |
