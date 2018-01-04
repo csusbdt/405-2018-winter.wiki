@@ -198,13 +198,13 @@ Also, specify a content type of _text/html_.
 res.setHeader('Content-Type', 'text/html');
 ~~~
 
-Place this server code in a file named _server2.js_.
-
 Note that the http server will automatically add a content length header
 for you but it will not automatically add the correct content type header.
+That's why we need to do this explicitly.
 
 You may want to read [the Synopsis page](http://nodejs.org/api/synopsis.html)
-and [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/).
+and [Anatomy of an HTTP Transaction](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/)
+to solve this problem.
 
 ## Submission
 
