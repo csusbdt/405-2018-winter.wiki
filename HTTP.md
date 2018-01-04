@@ -179,7 +179,7 @@ Run the client as follows.
 node client.js
 ~~~
 
-__problem__
+__problem: server2.js__
 
 Create an alternative server based on the [http module](https://nodejs.org/api/http.html).
 For each request received, have the server send the following content.
