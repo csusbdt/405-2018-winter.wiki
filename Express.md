@@ -99,13 +99,35 @@ const auth    = require('./auth');
 const express = require('express');
 ~~~
 
-Create instances of the builtin express middleware in server.js.
+Create an instance of the Express app object.
 
 ~~~
-// Express middleware:
-const app        = express();
-const static     = express.static('public');
+const app = express();
 ~~~
+
+Create an instance of the static content middleware.
+
+~~~
+const static = express.static('public');
+~~~
+
+Register the static content middleware followed by the authentication router.
+
+~~~
+app.use(static);
+app.use(auth.router);
+~~~
+
+The above code sends all requests through the static content module before
+applying session management and authentication logic.  This means that all
+requests for files in the public folder are allowed for non-authenticated users.
+
+If the path in an incoming request matches a file in the public folder, this file is
+returned and no other processing is done.
+If the path in the request does not match any file in the public folder,
+then Express sends the request to authentication router.
+This order of operations results from registering the static content module
+before registering the authentication router.
 
 
 
