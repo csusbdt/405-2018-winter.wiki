@@ -205,6 +205,13 @@ app.post('/color', urlencodedParser, (req, res) => {
 });
 ~~~
 
+Tell Express to start processing requests.
+
+~~~
+app.listen(port, () => {
+  console.log(`Server running at http://localhost:${port}/`);
+});
+~~~
 
 ## Submission
 
