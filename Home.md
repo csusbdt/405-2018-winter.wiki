@@ -22,7 +22,7 @@
 | sessions      | [[Sessions]]                                              | 10     | 5 days   |
 | login         | [[Login]]                                                 | 10     | 6 days   |
 | templates     | [[Templates]]                                             | 10     | 5 days   |
-| database      | [[Database]]                                              | 10     | |
+| db            | [[Db]]                                                    | 10     | 5 days   |
 | express       | [[Express]] rewrite the app to use the express framework  | 10     | |
 | ajax          | [[Ajax]] convert app to single-page, JSON                 | 10     | |
 | app           | [[App]] build an app                                      | 10     | |
