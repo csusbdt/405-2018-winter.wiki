@@ -182,6 +182,28 @@ app.get('/', function(req, res) {
 
 In the above code, the _render_ function of the response object tells express
 to use the template engine to render _index.html_ from the views folder.
+Note that the above code replaces _handleHomePage_ in the code in our previous assignment.
+
+Make similar changes to handle requests for _color.html_.
+
+To parse form submission from color.html, create an instance 
+of the urlencoded parser built into express.
+
+~~~
+const urlencodedParser = express.urlencoded({ extended: false });
+~~~
+
+The following shows how to use `urlencodedParser` to parse color form submission requests for _/color_.
+
+~~~
+app.post('/color', urlencodedParser, (req, res) => {
+  let username = req.session.username;
+  let color = req.body.color;
+  db.setUserColor(username, color, () => {
+    res.redirect('/');
+  }); 
+});
+~~~
 
 
 ## Submission
