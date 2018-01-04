@@ -38,8 +38,7 @@ npm install express
 ~~~
 
 To simplify server.js, put the session management and authentication
-code in a separate module named _auth.js_.  
-Here is what I developed for this purpose:
+code in a separate module named _auth.js_. Here is what I developed for this purpose:
 
 ~~~
 /* 
