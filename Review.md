@@ -25,7 +25,7 @@ I recommend that you review this simple [DOM Tutorial](https://dom-tutorials.app
 Two DOM features used in this course are the following.
 
 ~~~
-document.getElementById(id)
+document.getElementById
 element.innerHTML
 ~~~
 
