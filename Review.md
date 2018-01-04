@@ -22,6 +22,13 @@ The document object model (DOM) is
 a term that refers to the application programming interface (API) available to Javascript running in a Web page.
 I recommend that you review this simple [DOM Tutorial](https://dom-tutorials.appspot.com/).
 
+Two DOM features used in this course are the following.
+
+~~~
+document.getElementById(id)
+element.innerHTML
+~~~
+
 __Javascript__
 
 Javascript is the language browsers support to create dynamic Web pages.
