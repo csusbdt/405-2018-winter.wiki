@@ -176,7 +176,7 @@ Tell express how to press requests for the root path.
 
 ~~~
 app.get('/', function(req, res) {
-  res.render('index.html', { color: req.session.color });
+  res.render('home.html', { color: req.session.color });
 });
 ~~~
 
