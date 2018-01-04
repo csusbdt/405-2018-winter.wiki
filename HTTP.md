@@ -181,7 +181,7 @@ node client.js
 
 __problem: server2.js__
 
-Create an alternative server based on the [http module](https://nodejs.org/api/http.html).
+Create an alternative server with filename _server2.js_ based on the [http module](https://nodejs.org/api/http.html).
 For each request received, have the server send the following content.
 
 ~~~
