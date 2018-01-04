@@ -18,9 +18,9 @@ However, you don't need mastery of the subject to complete this course.
 
 __DOM__
 
-DOM stands for document object model;
-it is a term that refers to the API available to Javascript running in a Web page.
-I recommend that you review this simple [[DOM]] [DOM Tutorial](https://dom-tutorials.appspot.com/).
+The document object model (DOM) is
+a term that refers to the application programming interface (API) available to Javascript running in a Web page.
+I recommend that you review this simple [DOM Tutorial](https://dom-tutorials.appspot.com/).
 
 __Javascript__
 
