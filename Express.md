@@ -158,12 +158,30 @@ then Express sends the request to authentication router.
 This order of operations results from registering the static content module
 before registering the authentication router.
 
+Register our template engine with express.
+The argument 'html' in the following code tells express that the template
+files end with _.html_.
+
+~~~
+app.engine('html', engine);
+~~~
+
 Tell express to look up templates in the views folder.
 
 ~~~
 app.set('views', './views');
 ~~~
 
+Tell express how to press requests for the root path.
+
+~~~
+app.get('/', function(req, res) {
+  res.render('index.html', { color: req.session.color });
+});
+~~~
+
+In the above code, the _render_ function of the response object tells express
+to use the template engine to render _index.html_ from the views folder.
 
 
 ## Submission
