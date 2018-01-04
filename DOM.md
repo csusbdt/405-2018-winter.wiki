@@ -5,4 +5,5 @@ Here are the DOM features used in this course:
 
 ~~~
 document.getElementById(id)
+element.innerHTML
 ~~~
