@@ -93,6 +93,9 @@ router.use(function(req, res, next) {
 });
 ~~~
 
+Notice that the auth module handles login and logout.
+For this reason, we do not need these handlers in server.js.
+
 I put the template engine's implementation in its own module named _engine.js_.
 The following implementation works with our existing templates.
 
@@ -151,6 +154,12 @@ If the path in the request does not match any file in the public folder,
 then Express sends the request to authentication router.
 This order of operations results from registering the static content module
 before registering the authentication router.
+
+Tell express to look up templates in the views folder.
+
+~~~
+app.set('views', './views');
+~~~
 
 
 
