@@ -77,8 +77,6 @@ You should do the coding assignments on your own without copying code from other
 
 ## Grading
 
-
-
 Your score will be computed by dividing the total of all points earned by the total possible points. The following scale will be used to assign a letter grade. 
 
 | Percent  | Grade |
