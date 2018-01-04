@@ -104,19 +104,27 @@ The following implementation of engine.js works with our existing templates.
 ~~~
 const fs = require('fs');
 
+const homeTemplate  = fs.readFileSync('views/home.html'  , 'utf8');
+const colorTemplate = fs.readFileSync('views/color.html' , 'utf8');
+
 module.exports = function(filePath, options, cb) {
-  let params = options.params;
-  fs.readFile(filePath, function(err, content) {
-    if (err) return cb(err);
-    let html = content.toString();
-    const keys = Object.keys(params);
-    for (let i = 0; i < keys.length; ++i) {
-      let key = keys[i];
-      let value = params[key];
-      html = html.replace('#' + key + '#', value);
-    }
-    return cb(null, html);
-  });
+  const params = options.params;
+  const keys   = Object.keys(params);
+  let template = '<p>ERROR: unknown template</p>';
+
+  if (filePath.endsWith('/home.html')) {
+    template = homeTemplate;
+  } else if (filePath.endsWith('/color.html')) {
+    template = colorTemplate;
+  }
+
+  for (let i = 0; i < keys.length; ++i) {
+    let key   = keys[i];
+    let value = params[key];
+    template  = template.replace('#' + key + '#', value);
+  }
+
+  return cb(null, template);
 };
 ~~~
 
