@@ -6,11 +6,9 @@ and skills covered in this course.
 ## Instructions
 
 Create a Web application using the techniques presented in this course
-for an admin user to manage the user accounts of the button click counting application
-that you developed in previous assignments.
+for an admin user to manage the user accounts of the application you developed in the previous assignment.
 The application can either be a standalone separate application that operates on the same database
-as the click counting app or it can be integrated into the click counting app.
-I recommend that you build it as a separate application.
+as the base app or it can be integrated into it.
 
 The user management application should allow an admin user to do the following:
 
