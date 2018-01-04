@@ -17,7 +17,7 @@ or consult the [Git documentation](https://git-scm.com/documentation).
 
 If you create a remote repository on [GitLab](https://gitlab.com), 
 [GitHub](https://github.com) or [Bitbucket](https://bitbucket.org), 
-then add __csusbdt__ as a collaborator with read/write access.
+then add __csusbdt__ and __amit-l__ as collaborators with read/write access.
 
 ## Submission
 
