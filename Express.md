@@ -28,6 +28,18 @@ Implement your own template engine and use it in the app.
 See [Developing template engines for Express](http://expressjs.com/en/advanced/developing-template-engines.html)
 for details.
 
+Download and install the express module.
+
+~~~
+npm install express
+~~~
+
+In _server.js_ you'll need to _require_ the express module.
+
+~~~
+const express = require('express');
+~~~
+
 ## Submission
 
 Send an email to the TA and instructor with the following subject line.
