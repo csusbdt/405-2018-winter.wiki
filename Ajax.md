@@ -16,8 +16,6 @@ The running Javascript code modifies the Web page through an API referred to as 
 In this assignment we will send all HTTP messages with the _post_ method and
 transport all data in the form of a JSON encoded string representing a single Javascript object.
 
-CONTINUE FROM HERE
-
 ## Reading
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
@@ -30,6 +28,8 @@ is on the Mozilla Developer Network website at
 [HTTP access control (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
 ## Instructions
+
+CONTINUE FROM HERE
 
 Start by making a copy of the code developed in the [[Express]] assignment.
 
