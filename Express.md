@@ -13,6 +13,8 @@ with the Node.js Web development framework named Express.
 Create a new folder named _express_ to hold the files and folders comprising this assignment.
 Copy the files and folders from the [[Db]] assignment to use as a starting point.
 
+Create a database named _express_ for use with this assignment.
+
 Rewrite the app so that it relies on Express.  This involves at least three changes.
 
 First, Express provides a way to organize the routing logic by calls to `app.get`, `app.post`, `app.use`, etc.
