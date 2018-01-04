@@ -7,14 +7,16 @@ This object is used to send and receive HTTP messages with a Web application ser
 When a Web page receives data this way, it usually results in a visual change in the browser window.
 Maybe an item is added to a list, a message appears in a box, or any number of changes will result from
 receipt of new information from the server.
-These changes are accomplished by the Javascript that receives the new data through the XMLHttpRequest object.
+These changes are accomplished by the Javascript code that receives the new data through the XMLHttpRequest object.
 It does this by manipulating the HTML elements that specify of the Web page.
 It can do things like add a new _div_ element that contains text or change the value assigned to a
 CSS property.
 The running Javascript code modifies the Web page through an API referred to as the Document Object Model (DOM).
 
-In this assignment we will format POST and JSON.
-It does this with 
+In this assignment we will send all HTTP messages with the _post_ method and
+transport all data in the form of a JSON encoded string representing a single Javascript object.
+
+CONTINUE FROM HERE
 
 ## Reading
 
