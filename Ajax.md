@@ -22,11 +22,9 @@ CONTINUE FROM HERE
 
 Read up to and including step 3 of [Ajax - Getting Started](https://developer.mozilla.org/en-US/docs/AJAX/Getting_Started).
 
-Maybe include https://github.com/csusbdt/405-2015/wiki/JSON
+Become familiar with [JSON](http://www.json.org/).
 
-## Extra Reading
-
-An important topic not dealt with by the sample code in this course is
+An important topic not dealt with in this course is
 _cross-origin resource sharing (CORS)_.  A good explanation of this
 is on the Mozilla Developer Network website at
 [HTTP access control (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
