@@ -15,16 +15,16 @@ Copy the files and folders from the [[Db]] assignment to use as a starting point
 
 Rewrite the app so that it relies on Express.  This involves at least three changes.
 
-First, Express has static content middleware built-in,
+First, Express provides a way to organize the routing logic by calls to `app.get`, `app.post`, `app.use`, etc.
+You should use this approach to call handlers for the different types of incoming requests.
+
+Second, Express has static content middleware built-in,
 so you should remove the _st_ module and use the static content serving feature in Express.
 
-Second, Express has a method of supporting templates through a mechanism called a template engine.
+Third, Express has a method of supporting templates through a mechanism called a template engine.
 Implement your own template engine and use it in the app.
 See [Developing template engines for Express](http://expressjs.com/en/advanced/developing-template-engines.html)
 for details.
-
-Third, Express provides a way to organize the routing logic by calls to `app.get`, `app.post`, `app.use`, etc.
-You should use this approach to call handlers for the different types of incoming requests.
 
 ## Submission
 
