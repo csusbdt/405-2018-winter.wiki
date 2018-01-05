@@ -55,8 +55,6 @@ Study and experiment with this code.
 function ajax(url, reqObj, handler) {
   var req = new XMLHttpRequest();
   if (!req) {
-    // Opera Mini does not support XMLHttpRequest, which
-    // is 2.8% of global requests according to caniuse.com.
     alert('Browser not supported.'); 
     return;
   }
