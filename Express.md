@@ -37,6 +37,8 @@ Download and install the express module.
 npm install express
 ~~~
 
+__auth.js__
+
 To simplify server.js, put the session management and authentication
 code in a separate module named _auth.js_. Here is what I developed for this purpose:
 
@@ -98,6 +100,8 @@ router.use(function(req, res, next) {
 Notice that the auth module handles login and logout.
 For this reason, we do not need these handlers in server.js.
 
+__engine.js__
+
 I put the template engine's implementation in its own module named _engine.js_.
 The following implementation of engine.js works with our existing templates.
 
@@ -127,6 +131,8 @@ module.exports = function(filePath, options, cb) {
   return cb(null, template);
 };
 ~~~
+
+__server.js__
 
 In _server.js_ you'll need to _require_ the express module, auth module, and template engine module.
 
