@@ -6,6 +6,7 @@
 * This course is a variation on [CSE 405 from 2015](https://github.com/csusbdt/405-2015/wiki).
 * I will try using the Node [[Debugger]].
 * [[Syllabus]]
+* [Grade Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQdWLHk8sVzF3irm5yC1NOdslz_BItPDVtEIwPIKEVeoyrNeS2Lnil90siU1evxYaVACrP9_tqBZfAA/pubhtml?gid=1&single=true)
 
 ## Assignments
 
