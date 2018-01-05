@@ -11,16 +11,16 @@
 
 |       Id      |    Notes                                                  | Points | Due date |
 |---------------|-----------------------------------------------------------|--------|----------|
-| git           | [[Git]]                                                   | 10     | 3 days   |
-| review        | [[Review]]                                                | 10     | 4 days   |
-| http          | [[HTTP]]                                                  | 10     | 4 days   |
-| static        | [[Static Server]]                                         | 10     | 4 days   |
-| psql          | [[Psql]]                                                  | 10     | 4 days   |
-| pg            | [[Pg]]                                                    | 10     | 4 days   |
-| forms         | [[Forms]]                                                 | 10     | 5 days   |
-| sessions      | [[Sessions]]                                              | 10     | 5 days   |
-| login         | [[Login]]                                                 | 10     | 6 days   |
-| templates     | [[Templates]]                                             | 10     | 6 days   |
-| db            | [[Db]]                                                    | 10     | 6 days   |
-| express       | [[Express]]                                               | 10     | 6 days   |
-| app           | [[App]]                                                   | 25     | 14 days  |
+| git           | [[Git]]                                                   | 10     | Jan 11   |
+| review        | [[Review]]                                                | 10     | Jan 15   |
+| http          | [[HTTP]]                                                  | 10     | Jan 19   |
+| static        | [[Static Server]]                                         | 10     | Jan 23   |
+| psql          | [[Psql]]                                                  | 10     | Jan 27   |
+| pg            | [[Pg]]                                                    | 10     | Jan 31   |
+| forms         | [[Forms]]                                                 | 10     | Feb 5    |
+| sessions      | [[Sessions]]                                              | 10     | Feb 10   |
+| login         | [[Login]]                                                 | 10     | Feb 16   |
+| templates     | [[Templates]]                                             | 10     | Feb 22   |
+| db            | [[Db]]                                                    | 10     | Feb 28   |
+| express       | [[Express]]                                               | 10     | Mar 6    |
+| app           | [[App]]                                                   | 25     | Mar 20   |
