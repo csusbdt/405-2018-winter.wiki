@@ -6,12 +6,10 @@ and skills covered in this course.
 ## Instructions
 
 Create a Web application using the techniques presented in this course
-for an admin user to manage the user accounts of the application you developed in the previous assignment.
-The application can either be a standalone separate application that operates on the same database
-as the base app or it can be integrated into it.
-Base your design on application developed for the [[Express]] assignment.
+for an admin user to manage the user accounts of the application 
+you developed in the [[Express]] assignment.
 
-The user management application should allow an admin user to do the following:
+The new functionality should allow an admin user to do the following:
 
 * See a list of all users in the system.
 * Be able to create new accounts.
