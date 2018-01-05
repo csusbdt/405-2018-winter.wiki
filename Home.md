@@ -4,8 +4,8 @@ This is the course website for CSE 405 Winter Quarter 2018 at CSUSB.
 
 ## Announcements
 
-* [[Syllabus]]
 * [http://localhost:8000/](http://localhost:8000/)
+* [[Syllabus]]
 * [Grade Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQdWLHk8sVzF3irm5yC1NOdslz_BItPDVtEIwPIKEVeoyrNeS2Lnil90siU1evxYaVACrP9_tqBZfAA/pubhtml?gid=1&single=true)
 * [[Debugger]] 
 
