@@ -11,16 +11,16 @@
 
 |       Id      |    Notes                                                  | Points | Due date |
 |---------------|-----------------------------------------------------------|--------|----------|
-| git           | [[Git]]                                                   | 10     | 2 days   |
-| review        | [[Review]]                                                | 10     | 2 days   |
-| http          | [[HTTP]]                                                  | 10     | 5 days   |
+| git           | [[Git]]                                                   | 10     | 3 days   |
+| review        | [[Review]]                                                | 10     | 4 days   |
+| http          | [[HTTP]]                                                  | 10     | 4 days   |
 | static        | [[Static Server]]                                         | 10     | 4 days   |
 | psql          | [[Psql]]                                                  | 10     | 4 days   |
 | pg            | [[Pg]]                                                    | 10     | 4 days   |
-| forms         | [[Forms]]                                                 | 10     | 4 days   |
+| forms         | [[Forms]]                                                 | 10     | 5 days   |
 | sessions      | [[Sessions]]                                              | 10     | 5 days   |
 | login         | [[Login]]                                                 | 10     | 6 days   |
-| templates     | [[Templates]]                                             | 10     | 5 days   |
-| db            | [[Db]]                                                    | 10     | 5 days   |
-| express       | [[Express]]                                               | 10     | 5 days   |
-| app           | [[App]]                                                   | 25     | 6 days   |
+| templates     | [[Templates]]                                             | 10     | 6 days   |
+| db            | [[Db]]                                                    | 10     | 6 days   |
+| express       | [[Express]]                                               | 10     | 6 days   |
+| app           | [[App]]                                                   | 25     | 14 days  |
