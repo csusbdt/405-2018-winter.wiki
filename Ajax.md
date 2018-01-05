@@ -33,7 +33,9 @@ CONTINUE FROM HERE
 
 Start by making a copy of the code developed in the [[Express]] assignment.
 
-Place the following code in a file named _ajax.js_ in the static folder.
+Create a database named _ajax_ for this assignment.
+
+Place the following code in a file named _ajax.js_ in the public folder.
 Study and experiment with this code.
 
 ~~~
