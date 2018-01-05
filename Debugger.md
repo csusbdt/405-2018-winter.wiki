@@ -1,6 +1,7 @@
-Reference: [Node.js Debugger](https://nodejs.org/api/debugger.html)
+You might find the builtin [Node.js Debugger](https://nodejs.org/api/debugger.html)
+to be helpful.
 
-To see how to debug, run the following:
+To start a node program with the debugger activated, run the following:
 
     node inspect server.js
 
@@ -11,14 +12,15 @@ At the debugger prompt, use the following commands.
     next, n    execute next statement
     cont, c    continue until next breakpoint
     step, s    step in
-    out, o     step out
+    out , o    step out
 
-Also see [Stepping and Breakpoints](https://nodejs.org/api/debugger.html#debugger_stepping).
-
-You need to set breakpoints in the code with the following.
+You can set breakpoints in the code with the following.
 
     debugger;
 
+Or you can set breakpoints while the program is running.
+See [Stepping and Breakpoints](https://nodejs.org/api/debugger.html#debugger_stepping).
+
 When you run the program with _inspect_,
 it starts you in a paused state.
-So that normally you would enter 'c' to continue to hit a breakpoint.
+So that normally you would enter 'c' to continue, which will allow execution to reach a breakpoint.
