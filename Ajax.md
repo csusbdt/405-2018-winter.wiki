@@ -1,3 +1,5 @@
+# THIS ASSIGNMENT NOT USED IN THIS COURSE
+
 ## Overview
 
 The purpose of this assignment is to learn an alternative method of retrieving data from the server.
@@ -28,8 +30,6 @@ is on the Mozilla Developer Network website at
 [HTTP access control (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
 ## Instructions
-
-CONTINUE FROM HERE
 
 Start by making a copy of the code developed in the [[Express]] assignment.
 
@@ -104,7 +104,11 @@ function ajax(url, reqObj, handler) {
 }
 ~~~
 
-Reorganize the application so that button click events are handled using the ajax function.
+Reorganize the application so that there are only 2 templates: login.html and index.html.
+Move the color choosing form into index.html (and delete color.html).
+When the user changes their color choice, use Ajax to display the color change 
+and tell the server to update the database.
+Do this without reloading index.html; use DOM and XMLHttpRequest instead.
 
 ## Submission
 
