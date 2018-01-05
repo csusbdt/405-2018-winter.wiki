@@ -15,7 +15,7 @@
 | git           | [[Git]]                                                   | 10     | Jan 11   |
 | review        | [[Review]]                                                | 10     | Jan 15   |
 | http          | [[HTTP]]                                                  | 10     | Jan 19   |
-| static        | [[Static Server]]                                         | 10     | Jan 23   |
+| static        | [[Static]]                                                | 10     | Jan 23   |
 | psql          | [[Psql]]                                                  | 10     | Jan 27   |
 | pg            | [[Pg]]                                                    | 10     | Jan 31   |
 | forms         | [[Forms]]                                                 | 10     | Feb 5    |
