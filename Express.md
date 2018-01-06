@@ -106,29 +106,31 @@ I put the template engine's implementation in its own module named _engine.js_.
 The following implementation of engine.js works with our existing templates.
 
 ~~~
-const fs = require('fs');
+const fs   = require('fs');
+const path = require('path');
 
-const homeTemplate  = fs.readFileSync('views/home.html'  , 'utf8');
-const colorTemplate = fs.readFileSync('views/color.html' , 'utf8');
+const templates = []; 
 
-module.exports = function(filePath, options, cb) {
-  const params = options.params;
-  const keys   = Object.keys(params);
-  let template = '<p>ERROR: unknown template</p>';
+fs.readdir('./views', (err, filenames) => {
+  filenames = filenames.filter(filename => filename.endsWith('.html'));
+  filenames.forEach((filename) => {
+    let pathname = path.join(process.cwd(), 'views', filename);
+    templates[pathname] = fs.readFileSync(pathname, 'utf8');
+  });
+});
 
-  if (filePath.endsWith('/home.html')) {
-    template = homeTemplate;
-  } else if (filePath.endsWith('/color.html')) {
-    template = colorTemplate;
+module.exports = function(pathname, options, cb) {
+  let template = templates[pathname];
+  if (template === undefined) {
+    cb(null, '<p>ERROR: unknown template</p>');
+  } else {
+    const params = options.params;
+    const keys   = Object.keys(params);
+    keys.forEach((key) => {
+      template = template.replace('#' + key + '#', params[key]);
+    });
+    return cb(null, template);
   }
-
-  for (let i = 0; i < keys.length; ++i) {
-    let key   = keys[i];
-    let value = params[key];
-    template  = template.replace('#' + key + '#', value);
-  }
-
-  return cb(null, template);
 };
 ~~~
 
