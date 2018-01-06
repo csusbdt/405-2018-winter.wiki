@@ -121,16 +121,13 @@ fs.readdir('./views', (err, filenames) => {
 
 module.exports = function(pathname, options, cb) {
   let template = templates[pathname];
-  if (template === undefined) {
-    cb(null, '<p>ERROR: unknown template</p>');
-  } else {
-    const params = options.params;
-    const keys   = Object.keys(params);
-    keys.forEach((key) => {
-      template = template.replace('#' + key + '#', params[key]);
-    });
-    return cb(null, template);
-  }
+  if (template === undefined) cb(Error());
+  const params = options.params;
+  const keys   = Object.keys(params);
+  keys.forEach((key) => {
+    template = template.replace('#' + key + '#', params[key]);
+  });
+  return cb(null, template);
 };
 ~~~
 
