@@ -6,7 +6,7 @@
   <dt>Class meetings</dt>  <dd>100% online: no on-campus meetings</dd>
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Dr. David Turner, dturner@csusb.edu</dd>
-  <dt>Office hours</dt>    <dd>Mon 1:00 - 4:00, Thurs 3:00 - 4:00, JB 307b</dd>
+  <dt>Office hours</dt>    <dd>Tues/Tues 3:30 - 5:30 JB 340</dd>
   <dt>Teaching Assistant</dt> <dd>Amit Lawanghare, amitl@coyote.csusb.edu</dd>
   <dt>Course website</dt>  <dd><a href="https://github.com/csusbdt/405-2018-winter/wiki">https://github.com/csusbdt/405-2018-winter/wiki</a><dd>
 </dl>
