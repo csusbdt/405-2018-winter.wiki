@@ -27,6 +27,7 @@ Two DOM features used in this course are the following.
 ~~~
 document.getElementById
 element.innerHTML
+element.style
 ~~~
 
 __Javascript__
