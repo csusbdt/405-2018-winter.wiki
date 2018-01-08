@@ -5,6 +5,10 @@ To help you learn more about this topic in this course, you will maintain your s
 for assignments in folders within a Git repository that you, the course TA and instructor
 have access to.
 
+## Video
+
+* [Youtube](https://youtu.be/xZSxxZ4InEk)
+
 ## Instructions
 
 Set up a private remote git repository for use in this course.
