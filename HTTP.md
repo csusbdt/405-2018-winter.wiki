@@ -69,7 +69,7 @@ server.on('connection', (socket) => {
 
 ## Instructions
 
-Create a folder in your repository named _html_ to store the files for this assignment.
+Create a folder in your repository named _http_ to store the files for this assignment.
 
 __server.js__
 
