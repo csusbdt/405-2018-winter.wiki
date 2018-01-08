@@ -46,6 +46,10 @@ You should also probably become familiar with the
 Developing mastery of Javascript is essential for this course.
 You may want to spend additional time to study Javascript.
 
+## Video
+
+* [youtube](https://youtu.be/-Trd296AmYU)
+
 ## Instructions
 
 Create a folder in your repository named __review__ 
