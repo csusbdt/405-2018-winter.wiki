@@ -2,6 +2,10 @@
 
 The purpose of this assignment is to learn how Web browsers and servers communicate with the Hypertext Transport Protocol (HTTP).
 
+## Video
+
+* [Youtube](https://youtu.be/0-zq078wV7Y)
+
 ## Reading
 
 Read the following:
