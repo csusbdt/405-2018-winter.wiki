@@ -2,6 +2,8 @@
 
 The purpose of this assignment is to learn about relational databases and how to use a relational database called [PostgreSQL](http://www.postgresql.org).  See [How to pronounce PostgreSQL?](http://www.postgresql.org/files/postgresql.mp3)
 
+## Video
+
 In case this is useful to you, here is [an old presentation I gave on a similar assignment](http://youtu.be/mpuvMrbl6Sw).
 
 ## Setup
