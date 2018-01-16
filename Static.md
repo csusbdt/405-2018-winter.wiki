@@ -58,7 +58,7 @@ Test that browsers load and render the Web page as expected.
 __problem 2__
 
 Intercept requests for the path __/hi__ and return the following html instead of
-letting st handle the request.
+letting _st_ handle the request.
 
 ~~~
 <div>You requested /hi.</div>
