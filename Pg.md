@@ -24,7 +24,7 @@ Do the following to install the pg module.
 
 > The above command sometimes fails under Windows, displaying an error message with a path to a directory that ends with _AppData\npm_.  To fix the problem, run a terminal window as administrator and create the npm folder under AppData.  Then try the npm install command again.
 
-Write a Node.js program to perform the same database operations that you accomplished in the [psql](psql) assignment with the script to create, populate and test a PostgreSQL database.
+Write a Node.js program named _createdb.js_ to perform the same database operations that you accomplished in the [psql](psql) assignment with the script to create, populate and test a PostgreSQL database.
 
 You will need to load the pg module as follows.
 
