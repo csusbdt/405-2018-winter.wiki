@@ -9,6 +9,12 @@ To complete this assignment, you will need to refer to the [documentation of the
 
 Create folder named _pg_ to contain the work you do on this assignment.
 
+## Video
+
+I recorded a [long video](https://youtu.be/eMPZl4Te1t0) on this assignment.
+The code is a bit confusing because we are working with asynchronous functions that take callback functions.
+Viewing this video is optional -- only view if you are stuck and need help moving forward.
+
 ## Instructions
 
 Create a database named _pg_ for this assignment.
