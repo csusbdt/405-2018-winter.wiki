@@ -151,7 +151,7 @@ pool.end();
 
 __problem 1__
 
-Add the function _selectAll_ given below to your program (server.js)
+Add the function _selectAll_ given below to your program (createdb.js)
 and call it after inserting rows to display the results of an SQL select command to 
 display the contents of the test table.
 
@@ -169,7 +169,7 @@ function selectAll(client, cb) {
 
 __problem 2__
 
-Implement the following functions in your server code
+Implement the following functions in createdb.js
 and call them to test that they work.
 
 ~~~
