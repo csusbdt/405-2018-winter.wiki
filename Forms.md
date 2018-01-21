@@ -10,7 +10,7 @@ Read the following:
 * [Sending form data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Sending_and_retrieving_form_data)
 * [HTML form examples](http://www.html.am/html-codes/forms/)
 
-Use the server you developed for the [[Static server]] assignment as a foundation for doing this assignment.
+Use the server you developed for the [[Static]] server assignment as a foundation for doing this assignment.
 
 Add _index.html_ to the public folder with the following contents.
 
