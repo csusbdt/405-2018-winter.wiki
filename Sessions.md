@@ -40,9 +40,7 @@ function getSession(req, res) {
   if (sessionId === null || !sessions[sessionId]) {
     sessionId = createSessionId();
     setSessionCookie(res, sessionId);
-    sessions[sessionId] = {
-      buttonClicks: 0
-    };
+    sessions[sessionId] = {};
   }
   return sessions[sessionId];
 }
