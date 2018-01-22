@@ -11,10 +11,14 @@ A cookie is a string that server-side code sends to browsers in a _Set-cookie_ h
 and that browsers subsequently return to originating servers in a _Cookie_ header.
 So to understand sessions, you need to understand cookies.  Read [HTTP Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies) for more details.
 
+## Video
+
+[optional discussion on this assignment](https://youtu.be/4ciHnyzm_fM)
+
 ## Instructions
 
-Create a Web application that includes 2 radio buttons on a home page
-that enable the user to select between 2 colors that are used for text in
+Create a Web application that includes 3 radio buttons on a home page
+that enable the user to select between 3 colors that are used for text in
 the home page.
 
 The user's color choice should be maintained by the server so that
@@ -31,18 +35,18 @@ to better understand this code
 and to prepare for writing your own modules in the future.
 
 ~~~
-exports.getSession = getSession;
+exports.filter = filter;
 
 let sessions = {};
 
-function getSession(req, res) {
+function filter(req, res) {
   let sessionId = extractSessionId(req);
   if (sessionId === null || !sessions[sessionId]) {
     sessionId = createSessionId();
     setSessionCookie(res, sessionId);
-    sessions[sessionId] = {};
+    sessions[sessionId] = { color: 'FF0000' };
   }
-  return sessions[sessionId];
+  req.session = sessions[sessionId];
 }
 
 function extractSessionId(req) {
@@ -66,9 +70,10 @@ function setSessionCookie(res, sessionId) {
 }
 ~~~
 
-The above module exports a single function: `getSession`.
-The getSessions function will always return a session object
-and will set the necessary set-cookie header in the response object
+The above module exports a single function: `filter`.
+The filter function will make sure that a session object exists and
+is referenced by a prperty of the _req_ object named _session_.
+If needed, the filter function will set the necessary set-cookie header in the response object
 when a new session is created.
 
 To access this functionality, you need to access the sessions module 
@@ -78,41 +83,53 @@ in your main server code as follows.
 const sessions = require('./sessions');
 ~~~
 
-From this point, you can access session objects with the following.
+You should call the filter function when requests some into the server so
+that session objects are created for all connecting clients.
 
 ~~~
-let session = sessions.getSession(req, res);
+sessions.filter(req, res);
 ~~~
 
-One possible solution is to place the color picking form in a static file named _color.html_
-and generate HTML for requests to the root resource sing something like the following.
+You can then use the session object through the req object
+as shown in the following code example.
 
 ~~~
-    let session = sessions.getSession(req, res);
-    if (session.color === undefined) session.color = '000000';
-    res.statusCode = 200;
-    res.setHeader('Content-Type', 'text/html');
-    res.end(
-      '<p style="color: #' + session.color + '">Hello</p>\n' +
-      '<p><a href="color.html">Pick color</a></p>'
-    );
+if (req.url === '/') {
+  res.setHeader('Content-type', 'text/html');
+  res.end(
+    '<p style="color: #' + req.session.color + '">Hello</p>' +
+    '<form action="/color" method="post" enctype="x-www-form-urlencode">' +
+    '<input type="radio" name="color" value="FF0000" /> Red   <br>'       +
+    '<input type="radio" name="color" value="00FF00" /> Green <br>'       +
+    '<input type="radio" name="color" value="0000FF" /> Blue  <br>'       +
+    '<input type="submit" value="Submit" />'                              +
+    '</form>'
+  );
+}
 ~~~
 
-When the user submits the form in color.html, you can process it with something
+Note that the above code includes a form for selecting one of three colors.
+When the user submits the form, you can process it with something
 like the following.
 
 ~~~
 function handleColor(req, res) {
-  let body = ''; 
+  let body = '';
   req.on('data', (chunk) => {
     body += chunk;
   });
   req.on('end', () => {
-    let form = qs.parse(body);
-    let session = sessions.getSession(req, res);
-    session.color = form.color;
-    res.statusCode = 301;
-    res.setHeader('Location', '/');
+    const form = qs.parse(body);
+    if (
+      form.color !== 'FF0000' &&
+      form.color !== '00FF00' &&   
+      form.color !== '0000FF'
+    ) {
+      res.writeHead(400);
+      res.end('Bad request');
+    }
+    req.session.color = form.color;
+    res.writeHead(302, { 'Location': '/' });
     res.end();
   });
 }
