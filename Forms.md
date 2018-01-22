@@ -78,7 +78,7 @@ To better understand this process, you should study [http.IncomingMessage](https
 > __Tip:__ Make sure you turn off browser caching when testing your application 
 > so that you are not using stale data.
 
-__problem__
+__problem 1__
 
 Add the following checkboxes to the form.
 
@@ -94,6 +94,13 @@ Flavors checked: vanilla strawberry
 ~~~
 
 See [HTML form examples](http://www.html.am/html-codes/forms/) for example of checkboxes.
+
+__problem 2__
+
+Extend the Web application to include an example of radio buttons.
+
+Make sure that you display the user choice, similar to the checkbox problem.
+
 
 Also, to see how the data from the form arrives at the server,
 you can add the following logging command to your server code.
