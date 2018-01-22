@@ -9,6 +9,8 @@ for help understanding this assignment.
 
 ## Instructions
 
+Create a folder named _forms_ to hold the files for this assignment.
+
 Read the following:
 
 * [Introduction to the server side](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction)
