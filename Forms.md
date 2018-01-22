@@ -2,6 +2,11 @@
 
 The purpose of this activity is to understand HTML form data submission.
 
+## Video
+
+You may optionally watch [my youtube video on the forms assignment](https://youtu.be/zaIrDztOqaU)
+for help understanding this assignment.
+
 ## Instructions
 
 Read the following:
