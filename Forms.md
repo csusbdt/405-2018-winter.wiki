@@ -78,7 +78,7 @@ To better understand this process, you should study [http.IncomingMessage](https
 > __Tip:__ Make sure you turn off browser caching when testing your application 
 > so that you are not using stale data.
 
-__problem 1__
+__problem__
 
 Add the following checkboxes to the form.
 
@@ -101,12 +101,6 @@ you can add the following logging command to your server code.
 ~~~
 console.log(form);
 ~~~
-
-__problem 2__
-
-Extend the Web application to include an example of radio buttons.
-
-Make sure that you display the user choice, similar to the checkbox problem.
 
 ## Submission
 
