@@ -46,7 +46,7 @@ function handleFormTest(req, res) {
     body += chunk;
   });
   req.on('end', () => {
-    let form = qs.parse(body);
+    const form = qs.parse(body);
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/html');
     res.end('<p>Hello, ' + form.firstname + ' ' + form.lastname + '</p>\n');
