@@ -15,6 +15,11 @@ So to understand sessions, you need to understand cookies.  Read [HTTP Cookies](
 
 [optional discussion on this assignment](https://youtu.be/4ciHnyzm_fM)
 
+The sessions implementation presented in this video is for illustration purposes only;
+it is not production quality.
+For a production server, you should probably use a session management module 
+retrieved through npm such as _passport_.
+
 ## Instructions
 
 Create a Web application that includes 3 radio buttons on a home page
