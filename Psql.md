@@ -33,7 +33,7 @@ During installation and setup, select defaults when available.
 Leave the username as <em>postgres</em> but you will need to pick a password.
 The password is not critical, unless you plan to open up your database to the outside,
 so set something easy to remember.
-Do not run StackBuilder; exit installation when you reach this point.
+Do not run StackBuilder; uncheck this so it is not installed.
 
 To run the PostgreSQL server, run the following from the command line.
 Adjust the path to match the location of runpsql.bat in your system.
