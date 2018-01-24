@@ -108,7 +108,7 @@ Create a database called _sam_ as follows.
 Create file _sam.sql_ that contains a script that demonstrates the 6 operations listed above.
 You should be able to run this script as follows.
 
-    psql -U postgres sam < sam.sql
+    psql -U postgres -d sam -f sam.sql
 
 Here are my example commands for this exercise.
 
