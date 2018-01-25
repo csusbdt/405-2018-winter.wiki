@@ -17,6 +17,8 @@ Read the following:
 * [HTTP: Response Codes](https://dev.opera.com/articles/http-response-codes/)
 * [What HTTP response headers are required](https://stackoverflow.com/questions/4726515/what-http-response-headers-are-required)
 
+For more on TCP/IP, see [Introduction to TCP/IP](https://www.coursera.org/learn/tcpip) on Coursera.
+
 Study the following code and use for a Web server program.
 
 ~~~
