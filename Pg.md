@@ -15,6 +15,17 @@ I recorded a [long video](https://youtu.be/eMPZl4Te1t0) on this assignment.
 The code is a bit confusing because we are working with asynchronous functions that take callback functions.
 Viewing this video is optional -- only view if you are stuck and need help to move forward.
 
+In the video I worked under OS X and did not set a password when I installed the Postgres server.
+So in the video, I did not not need to provide a postgres server password.
+However, installation of Postgres on Windows requires that the user specify a password.
+So if you are working on Windows, you need to run your code as follows.
+
+~~~
+PGPASSWORD='1234' node createdb.js
+~~~
+
+In the above command, you need to replace _1234_ with the password that you set.
+
 ## Instructions
 
 Create a database named _pg_ for this assignment.
