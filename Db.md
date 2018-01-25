@@ -78,7 +78,6 @@ function getUser(username, password, cb) {
               "where username=$1::text and password=$2::text";
     const params = [username, password];
     client.query(q, params, (err, result) => {
-      done();
       if (err) {
         console.log(err.stack);
         cb(null);
@@ -90,6 +89,7 @@ function getUser(username, password, cb) {
           color: row['color']
         });
       }
+      done();
     });
   });
 }
