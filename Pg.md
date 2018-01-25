@@ -21,7 +21,7 @@ However, installation of Postgres on Windows requires that the user specify a pa
 So if you are working on Windows, you need to run your code as follows.
 
 ~~~
-PGPASSWORD='1234' node createdb.js
+PGPASSWORD="1234" node createdb.js
 ~~~
 
 In the above command, you need to replace _1234_ with the password that you set.
@@ -69,7 +69,7 @@ specify the password on the command line when you run the program.
 The following shows how to do this.
 
 ~~~
-PGPASSWORD='1234' node createdb.js
+PGPASSWORD="1234" node createdb.js
 ~~~
 
 __pooling__
