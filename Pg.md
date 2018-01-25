@@ -21,7 +21,7 @@ However, installation of Postgres on Windows requires that the user specify a pa
 So if you are working on Windows, you need to run your code as follows.
 
 ~~~
-PGPASSWORD="1234" node createdb.js
+PGUSER="postgres" PGPASSWORD="1234" node createdb.js
 ~~~
 
 In the above command, you need to replace _1234_ with the password that you set.
@@ -61,7 +61,8 @@ If you set a password on the database, you will also need to provide this to the
 an environmental variable.  You can put the password directly in your code as follows.
 
 ~~~
-process.env.PGPASSWORD = '1234';  // change to your password
+process.env.PGUSER = 'postgres';
+process.env.PGPASSWORD = '1234';  // replace 1234 with your password
 ~~~
 
 To avoid putting your password in the code, you can alternatively
@@ -69,7 +70,7 @@ specify the password on the command line when you run the program.
 The following shows how to do this.
 
 ~~~
-PGPASSWORD="1234" node createdb.js
+PGUSER="postgres" PGPASSWORD="1234" node createdb.js
 ~~~
 
 __pooling__
