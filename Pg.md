@@ -65,11 +65,14 @@ process.env.PGPASSWORD = '1234';  // change to your password
 ~~~
 
 To avoid putting your password in the code, you can alternatively
-set the password on the command line when you run the program.
+specify the password on the command line when you run the program.
+The following shows how to do this.
 
 ~~~
 PGPASSWORD='1234' node createdb.js
 ~~~
+
+__pooling__
 
 It's possible to create individual database connections
 but in a production environment you should use a pool of
