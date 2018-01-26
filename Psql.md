@@ -101,9 +101,13 @@ You may also find the following psql commands useful; these are not standard SQL
 \q                -- quit
 ~~~
 
-Create a database called _sam_ as follows.
+Under Mac OS X and Linux, create a database called _sam_ as follows.
 
     createdb sam
+
+Under Windows, do the following under the git bash shell, replacing _1234_ with your password.
+    
+    PGUSER="postgres" PGPASSWORD="1234" createdb sam
 
 Create file _sam.sql_ that contains a script that demonstrates the 6 operations listed above.
 You should be able to run this script as follows.
