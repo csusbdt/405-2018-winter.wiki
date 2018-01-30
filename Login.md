@@ -4,6 +4,10 @@ The purpose of this assignment is to learn how to implement user login.
 For this, you will extend the the code you developed for the [[Sessions]] assignment
 so that only logged in users can access index.html.
 
+## Video
+
+* [optional video](https://youtu.be/zwEHG06-9Ig)
+
 ## Instructions
 
 Create a new folder named _login_ to hold the files and folders comprising this assignment.
