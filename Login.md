@@ -118,7 +118,7 @@ redirectLoginPage(res);
 
 After making these changes, test that the app works as expected.
 
-__problem 1__
+__problem__
 
 Add a property named `lastAccess` to session objects to record the last time the session object was accessed.
 Use [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) to obtain the current moment in milliseconds.
