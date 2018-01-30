@@ -107,7 +107,7 @@ When you receive a request for _/logout_, you need to do two things.
 First, you delete the username property from the session object.
 
 ~~~
-delete session.username;
+delete req.session.username;
 ~~~
 
 Second, you redirect the browser to the login page.
