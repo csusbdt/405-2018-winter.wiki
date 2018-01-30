@@ -41,7 +41,7 @@ and then redirect the user to the application's home page.
 
 ~~~
 // User submitted correct username and password.
-session.username = form.username;
+req.session.username = form.username;
 redirectHomePage(res);
 ~~~
 
