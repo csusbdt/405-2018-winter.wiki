@@ -14,7 +14,7 @@ How you do this depends on your operating system and maybe other factors.
 
 __Under OS X ...__
 
-Download the Postgres.app and copy it into your Applications folder.
+Download [Postgres.app](https://postgresapp.com/) and copy it into your Applications folder.
 Add the following export to ~/.bash_profile;
 this will let you easily launch the command line tools inside a terminal window.
 
