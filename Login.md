@@ -122,17 +122,6 @@ redirectLoginPage(res);
 
 After making these changes, test that the app works as expected.
 
-__problem__
-
-Add a property named `lastAccess` to session objects to record the last time the session object was accessed.
-Use [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now) to obtain the current moment in milliseconds.
-
-Use the lastAccess property to expire sessions that have not been accessed within
-the last 5 seconds (5000 milliseconds).
-Each time you create a new session remove all expired sessions from the sessions object.
-
-Fully test your implementation to verify correctness.
-
 ## Submission
 
 Send an email to the TA and instructor with the following subject line.
