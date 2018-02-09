@@ -129,8 +129,7 @@ Use [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referen
 
 Use the lastAccess property to expire sessions that have not been accessed within
 the last 5 seconds (5000 milliseconds).
-Check for expired sessions each time you create a new session and
-use [Array.prototype.filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) to remove expired sessions from the sessions object.
+Each time you create a new session remove all expired sessions from the sessions object.
 
 Fully test your implementation to verify correctness.
 
