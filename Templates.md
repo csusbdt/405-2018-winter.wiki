@@ -80,7 +80,7 @@ The following code shows one way to accomplish this.
 
 ~~~
   var html;
-  switch (session.color) {
+  switch (req.session.color) {
     case 'FF0000':
       html = colorTemplate.replace('#red#'   , 'checked');
       html = html         .replace('#green#' , '       ');
