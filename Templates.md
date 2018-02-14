@@ -16,6 +16,10 @@ In this assignment, you will move the home page template code into the file syst
 You will also convert the color choosing html into a template
 so that the current color choice is shown by a preselected radio button.
 
+## Video
+
+[optional video](https://youtu.be/JwB110KL02c)
+
 ## Instructions
 
 Create a new folder named _templates_ to hold the files and folders comprising this assignment.
