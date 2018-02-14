@@ -57,7 +57,7 @@ In this template the string `#color#` is a placeholder for a hexadecimal color v
 When this file is requested, you can accomplish this replacement as follows.
 
 ~~~
-const html = homeTemplate.replace('#color#', session.color);
+const html = homeTemplate.replace('#color#', req.session.color);
 ~~~
 
 The following shows a possible _color.html_.
