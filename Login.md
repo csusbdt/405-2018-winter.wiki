@@ -56,7 +56,7 @@ The following provides an implementation of _redirectHomePage_.
 
 ~~~
 function redirectHomePage(res) {
-  res.statusCode = 301;
+  res.statusCode = 302;
   res.setHeader('Location', '/');
   res.end();
 }
