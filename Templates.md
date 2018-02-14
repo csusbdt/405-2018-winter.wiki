@@ -5,7 +5,7 @@ which are incomplete HTML documents that contain placeholders for data to be ins
 
 The server you developed for the login assignment uses a template 
 to generate the application home page,
-the page that shows the user's color preference.
+which shows the user's color preference.
 It's a template because the color choice is inserted into the HTML doc
 for each request based on the color choice stored in the session objects.
 
