@@ -6,7 +6,8 @@ so that only logged in users can access index.html.
 
 ## Video
 
-* [optional video](https://youtu.be/zwEHG06-9Ig)
+* [optional video, part 1 of 2](https://youtu.be/zwEHG06-9Ig)
+* [optional video, part 2 of 2](https://youtu.be/-TqE9uUhuq8)
 
 ## Instructions
 
