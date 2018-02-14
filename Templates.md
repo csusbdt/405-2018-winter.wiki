@@ -12,9 +12,9 @@ for each request based on the color choice stored in the session objects.
 The HTML code for the home page of the login app is embedded in the server source code.
 However, HTML templates are normally stored in the file system and loaded when the
 server starts or as needed to satisfy incoming requests.
-In this assignment, you will move the home page template code into the file system
-and convert color.html to a template so that the current color choice can be shown
-to the users when they load the page.
+In this assignment, you will move the home page template code into the file system.
+You will also convert the color choosing html into a template
+so that the current color choice is shown by a preselected radio button.
 
 ## Instructions
 
@@ -107,7 +107,7 @@ The following code shows one way to accomplish this.
 __problem__
 
 Convert the login form to a template.
-Include a placeholder in the login form template to include
+Include a placeholder in the login template to include
 messages to the user.
 When the user supplies an incorrect username and password pair,
 include the message _Bad username or password_ with the login form.
