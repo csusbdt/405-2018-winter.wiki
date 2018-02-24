@@ -4,8 +4,7 @@ The purpose of this assignment is to learn how to store application data in a da
 
 ## Video
 
-<!-- [optional video covering this assignment](https://youtu.be/lT9iyrO6h4E) -->
-Not yet available.
+[optional video covering this assignment](https://youtu.be/Sd0rPlgJAK4)
 
 ## Instructions
 
