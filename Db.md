@@ -2,6 +2,10 @@
 
 The purpose of this assignment is to learn how to store application data in a database.
 
+## Video
+
+[optional video covering this assignment](https://youtu.be/lT9iyrO6h4E)
+
 ## Instructions
 
 Create a new folder named _db_ to hold the files and folders comprising this assignment.
