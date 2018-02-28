@@ -31,7 +31,7 @@ for details.
 Another change you should make is to make use of the redirect function that
 express adds to the response object `res`.
 
-Download and install the express module.
+To get started, download and install the express module.
 
 ~~~
 npm install express
