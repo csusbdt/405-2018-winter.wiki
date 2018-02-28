@@ -197,6 +197,8 @@ app.get('/', function(req, res) {
 });
 ~~~
 
+Similar code needs to be written to handle requests for _color.html_.
+
 In the above code, the _render_ function of the response object tells Express
 to use the template engine to render _index.html_ from the views folder.
 Note that the above code replaces _handleHomePage_ in the code in our previous assignment.
