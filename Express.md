@@ -167,25 +167,25 @@ requests for files in the public folder are allowed for non-authenticated users.
 If the path in an incoming request matches a file in the public folder, this file is
 returned and no other processing is done.
 If the path in the request does not match any file in the public folder,
-then Express sends the request to authentication router.
+then the above code sends the request to authentication router.
 This order of operations results from registering the static content module
-before registering the authentication router.
+before registering the authentication router (_auth.router_).
 
-Register our template engine with express.
-The argument 'html' in the following code tells express that the template
+We need to register our template engine with Express.
+The argument 'html' in the following code tells Express that the template
 files end with _.html_.
 
 ~~~
 app.engine('html', engine);
 ~~~
 
-Tell express to look up templates in the views folder.
+Tell Express to look up templates in the views folder.
 
 ~~~
 app.set('views', './views');
 ~~~
 
-Tell express how to press requests for the root path.
+Tell Express how to process requests for the root path.
 
 ~~~
 app.get('/', function(req, res) {
@@ -197,7 +197,7 @@ app.get('/', function(req, res) {
 });
 ~~~
 
-In the above code, the _render_ function of the response object tells express
+In the above code, the _render_ function of the response object tells Express
 to use the template engine to render _index.html_ from the views folder.
 Note that the above code replaces _handleHomePage_ in the code in our previous assignment.
 
