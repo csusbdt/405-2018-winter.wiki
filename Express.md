@@ -8,6 +8,10 @@ with the Node.js Web development framework named Express.
 * [Express](https://www.npmjs.com/package/express)
 * [Express/Node introduction](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction)
 
+## Video
+
+[optional video](https://youtu.be/q27AEozfL1Q)
+
 ## Instructions
 
 Create a new folder named _express_ to hold the files and folders comprising this assignment.
