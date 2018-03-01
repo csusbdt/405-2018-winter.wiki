@@ -61,7 +61,7 @@ const db          = require('./db.js');
 
 const urlencodedParser = express.urlencoded({ extended: false });
 
-let router = express.Router();
+const router = express.Router();
 
 module.exports = router;
 
@@ -157,7 +157,7 @@ Register the static content middleware followed by the authentication router.
 
 ~~~
 app.use(static);
-app.use(auth.router);
+app.use(auth);
 ~~~
 
 The above code sends all requests through the static content module before
@@ -189,7 +189,7 @@ Tell Express how to process requests for the root path.
 
 ~~~
 app.get('/', function(req, res) {
-  let username = req.session.username;
+  const username = req.session.username;
   db.getUserColor(username, (color) => {
     const params =  { color: color };
     res.render('home.html', { params: params });
@@ -216,8 +216,8 @@ The following shows how to use `urlencodedParser` to parse color form submission
 
 ~~~
 app.post('/color', urlencodedParser, (req, res) => {
-  let username = req.session.username;
-  let color = req.body.color;
+  const username = req.session.username;
+  const color = req.body.color;
   db.setUserColor(username, color, () => {
     res.redirect('/');
   }); 
