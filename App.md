@@ -13,7 +13,7 @@ The new functionality should allow an admin user to do the following:
 
 * See a list of all users in the system.
 * Be able to create new accounts.
-* Be able to edit an account (change password and change click counts but not username).
+* Be able to change the password of any user.
 * Be able to delete accounts.
 
 ## Submission
